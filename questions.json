@@ -4,7 +4,8 @@
     "type": "grammar",
     "category": "EEE-4",
     "year": "2024",
-    "title": "Lo siento, ______ llamarte para confirmar si el horario era adecuado.",
+    "title": "1. Elige la opción que mejor complete la frase:",
+    "subtitle": "Lo siento, ______ llamarte para confirmar si el horario era adecuado.",
     "audio": "",
     "options": {
       "A": "A) me olvidé",
@@ -13,14 +14,15 @@
       "D": "D) me lo olvidé"
     },
     "answer": "B",
-    "analysis": "利益与格，因此选B。"
+    "analysis": "使用 se me olvidó 这一利益与格的无意志表达，后面的动词不定式 llamarte... 是句子的真正主语（单数），固定搭配为 se me olvidó，故选 B。"
   },
   {
     "id": 2,
     "type": "grammar",
     "category": "EEE-4",
     "year": "2024",
-    "title": "Oye, te cuento mis secretos porque sé que eres muy ______.",
+    "title": "2. Elige la opción que mejor complete la frase:",
+    "subtitle": "Oye, te cuento mis secretos porque sé que eres muy ______.",
     "audio": "",
     "options": {
       "A": "A) descrito",
@@ -29,14 +31,15 @@
       "D": "D) dispuesto"
     },
     "answer": "C",
-    "analysis": "discreto adj. 谨慎的；不张扬的；能保守秘密的。"
+    "analysis": "词汇辨析。discreto/a 表示“谨慎的、能够保守秘密的”，符合上下文语境“跟你说秘密”；descrito 为描述（describir）的过去分词；descreído 意为不信教的、怀疑的；dispuesto 意为准备好的、乐意的。因此选 C。"
   },
   {
-   "id":3,
+    "id": 3,
     "type": "grammar",
     "category": "EEE-4",
     "year": "2024",
-    "title": "______ deseen el puesto de trabajo tendrán que presentar su currículum vitae antes del 15 de este mes.",
+    "title": "3. Elige la opción que mejor complete la frase:",
+    "subtitle": "______ deseen el puesto de trabajo tendrán que presentar su currículum vitae antes del 15 de este mes.",
     "audio": "",
     "options": {
       "A": "A) Todos",
@@ -45,135 +48,241 @@
       "D": "D) Los cuales"
     },
     "answer": "C",
-    "analysis": "这里的 Quienes 是没有明确先行词的关系代词，相当于Las personas que。它既指人，又能直接引导关系从句，因此后面可以直接接deseen."
+    "analysis": "考察无先行词的关系代词。Quienes 相当于 Las personas que（...的人们），独立引导关系从句并在主句中作主语。Todos 后面通常需要加 que 才能引导从句（如 Todos los que...）；Cualesquiera 意为任何一个；Los cuales 引导有先行词的限制性或非限制性从句。故选 C。"
   },
   {
     "id": 4,
-    "type": "cloze",
+    "type": "grammar",
     "category": "EEE-4",
     "year": "2024",
-    "title": "TEXTO 1. Selecciona la opción adecuada para cada uno de los espacios en blanco (11-18):",
-    "subtitle": "La calidad de la traducción automática ha mejorado ___1___ pasos agigantados en los últimos años gracias a los avances de la inteligencia artificial. Su impacto ___2___ la rapidez y eficiencia de los servicios de traducción ha puesto ___3___ la mesa el debate acerca de la supervivencia de ___4___ profesión. Pero ¿puede la inteligencia artificial en el momento actual superar a la traducción humana? ___5___ las fortalezas de la traducción automática se encuentra su potencial para producir un elevado volumen de traducciones en un tiempo récord; entre sus debilidades, los errores ___6___ fallos del algoritmo (算法), las pérdidas contextuales y la ausencia de emociones. La resolución de los fallos técnicos y la alimentación del sistema ___7___ información contextual son solamente ___8___ cuestión de tiempo, pero las emociones son el talón de Aquiles de la traducción automática y una de las herramientas más poderosas del traductor humano frente a los avances de la inteligencia artificial.",
+    "title": "4. Elige la opción que mejor complete la frase:",
+    "subtitle": "Para un documentalista, rodar para una cadena como National Geographic significa, de alguna forma, haber llegado a la ______ de la carrera profesional.",
     "audio": "",
     "options": {
-      "A": "1. A) a",
-      "B": "1. B) de",
-      "C": "1. C) entre"
+      "A": "A) cabeza",
+      "B": "B) cima",
+      "C": "C) montaña",
+      "D": "D) colina"
     },
-    "answer": "A",
-    "analysis": "考察固定短语。西语中表示“大步流星地”、“突飞猛进地”固定副词短语为 «a pasos agigantados»，介词固定使用 a。因此选 A。"
+    "answer": "B",
+    "analysis": "考察固定词组与比喻修辞。llegar a la cima de la carrera profesional 意为“达到职业生涯的巅峰”。cima 表示“山顶、顶峰”，常用来比喻最高点；cabeza（头部/首脑）、montaña（大山）、colina（丘陵）均不符合此处的固定比喻搭配。因此选 B。"
   },
   {
     "id": 5,
-    "type": "cloze",
+    "type": "grammar",
     "category": "EEE-4",
     "year": "2024",
-    "title": "TEXTO 1. (Continuación) Espacio [12]:",
-    "subtitle": "Su impacto ___12___ la rapidez y eficiencia de los servicios de traducción ha puesto ___13___ la mesa...",
+    "title": "5. Elige la opción que mejor complete la frase:",
+    "subtitle": "El mercado presents una tendencia al alza ______ del optimismo que han generado las recientes inversiones.",
     "audio": "",
     "options": {
-      "A": "2. A) en",
-      "B": "2. B) hacia",
-      "C": "2. C) para"
+      "A": "A) a diferencia",
+      "B": "B) a falta",
+      "C": "C) debajo",
+      "D": "D) a raíz"
     },
-    "answer": "A",
-    "analysis": "考察介词搭配。名词 impacto（影响）后面习惯上与介词 en 搭配，表示“对……带来的影响/冲击” (impacto en algo)。因此选 A。"
+    "answer": "D",
+    "analysis": "考察短语辨析。a raíz de 意为“由于……、作为……的结果”，引出市场上涨的原因（因为近期投资带来的乐观情绪）；a diferencia de（与……不同）；a falta de（缺少……）；debajo de（在……下方）。因此选 D。"
   },
   {
     "id": 6,
-    "type": "cloze",
+    "type": "grammar",
     "category": "EEE-4",
     "year": "2024",
-    "title": "TEXTO 1. (Continuación) Espacio [13]:",
-    "subtitle": "...ha puesto ___13___ la mesa el debate acerca de la supervivencia...",
+    "title": "6. Elige la opción que mejor complete la frase:",
+    "subtitle": "Los bosques tropicales han disminuido en un 62% durante 20 years, ______ los animales que viven en ellos se estén ahogando.",
     "audio": "",
     "options": {
-      "A": "3. A) a",
-      "B": "3. B) ante",
-      "C": "3. C) sobre"
+      "A": "A) de ahí que",
+      "B": "B) así que",
+      "C": "C) de hecho",
+      "D": "D) porque"
     },
-    "answer": "C",
-    "analysis": "考察固定动词短语。表示“把……摆上台面/提起讨论”的西语经典习语为 «poner sobre la mesa algo»（直译：放在桌子上）。因此选 C。"
+    "answer": "A",
+    "analysis": "考察结果从句与虚拟语气的联动。观察后半句的动词形式为 se estén ahogando（现在虚拟时复数），在表结果的连词中，只有 «de ahí que» 后面必须强制使用虚拟语气；así que（因此）后接陈述语气。因此选 A。"
   },
   {
     "id": 7,
-    "type": "cloze",
+    "type": "grammar",
     "category": "EEE-4",
     "year": "2024",
-    "title": "TEXTO 1. (Continuación) Espacio [14]:",
-    "subtitle": "...el debate acerca de la supervivencia de ___4___ profesión.",
+    "title": "7. Elige la opción que mejor complete la frase:",
+    "subtitle": "La curiosidad es el ______ que conduce a una persona a la action para investigar lo que es verdad.",
     "audio": "",
     "options": {
-      "A": "4. A) / (无冠词)",
-      "B": "4. B) la",
-      "C": "4. C) una"
+      "A": "A) razón",
+      "B": "B) fuente",
+      "C": "C) origen",
+      "D": "D) motor"
     },
-    "answer": "B",
-    "analysis": "考察冠词用法。此处的“职业”特指前文一直在谈论的“翻译职业”（la profesión de traducción），属于特定概念，故使用定冠词 la。因此选 B。"
+    "answer": "D",
+    "analysis": "考察名词词义与阴阳性辨析。首先观察空格前的定冠词为阳性单数 'el'。选项中的 razón（原因/理智）和 fuente（源泉/泉水）都是阴性名词（la razón / la fuente），直接排除；origen（起源）虽为阳性，但在此处语境中，比喻促使人去行动的“发动机/核心动力”，用 motor 最为地道贴切。因此选 D。"
   },
   {
     "id": 8,
-    "type": "cloze",
+    "type": "grammar",
     "category": "EEE-4",
     "year": "2024",
-    "title": "TEXTO 1. (Continuación) Espacio [15]:",
-    "subtitle": "___5___ las fortalezas de la traducción automática se encuentra su potencial...",
+    "title": "8. Elige la opción que mejor complete la frase:",
+    "subtitle": "Estas actividades físicas son particularmente necesarias para las personas ______ exceso de grasa tiende a acumularse en torno a la cintura.",
     "audio": "",
     "options": {
-      "A": "5. A) Con",
-      "B": "5. B) En",
-      "C": "5. C) Entre"
+      "A": "A) cuyo",
+      "B": "B) cuyas",
+      "C": "C) en las que",
+      "D": "D) con las que"
     },
-    "answer": "C",
-    "analysis": "考察空间/范围介词。根据后半句的复数名词 las fortalezas（诸多优势）以及动词 se encuentra（位于……之中），可以确定这里表达“在这些优势当中，包括……”，后文也用了 entre sus debilidades 进行句式对应，故选 Entre。因此选 C。"
+    "answer": "A",
+    "analysis": "考察关系代词 cuyo 的用法。cuyo（……的）表示所属关系，其阴阳性及单复数必须与它后面修饰的名词保持一致。由于后面紧跟的名词是 exceso（阳性单数），所以必须使用阳性单数形式 cuyo；cuyas 为阴性复数，排除。因此选 A。"
   },
   {
     "id": 9,
-    "type": "cloze",
+    "type": "grammar",
     "category": "EEE-4",
     "year": "2024",
-    "title": "TEXTO 1. (Continuación) Espacio [16]:",
-    "subtitle": "...entre sus debilidades, los errores ___16___ fallos del algoritmo (算法)...",
+    "title": "9. Elige la opción que mejor complete la frase:",
+    "subtitle": "______ trabaje, no podré terminar el proyecto antes del lunes.",
     "audio": "",
     "options": {
-      "A": "6. A) contra",
-      "B": "6. B) en",
-      "C": "6. C) por"
+      "A": "A) Por mucho que",
+      "B": "B) Siempre que",
+      "C": "C) Tan pronto como",
+      "D": "D) Con tal de que"
     },
-    "answer": "C",
-    "analysis": "考察介词逻辑。这里的“算法错误”指的是“由算法所导致的错误”，用介词 por 引导逻辑施事者或原因（los errores causados por los fallos del algoritmo）。因此选 C。"
+    "answer": "A",
+    "analysis": "考察让步从句的逻辑语义。从句中的动词 trabaje 为虚拟语气（表示无论我怎么努力工作）。根据主句的逻辑 '我都无法在周一前完成项目'，可知此处为让步逻辑。Por mucho que + 虚拟语气 意为“无论多么……、不管怎么……”，符合语境；Siempre que（只要）、Tan pronto como（一……就）、Con tal de que（只要……就）在逻辑上均说不通。因此选 A。"
   },
   {
     "id": 10,
-    "type": "cloze",
+    "type": "grammar",
     "category": "EEE-4",
     "year": "2024",
-    "title": "TEXTO 1. (Continuación) Espacio [17]:",
-    "subtitle": "La resolución de los fallos técnicos y la alimentación del sistema ___17___ información contextual...",
+    "title": "10. Elige la opción que mejor complete la frase:",
+    "subtitle": "La espera en la consulta ______ porque la médica estaba hablando con otro paciente.",
     "audio": "",
     "options": {
-      "A": "7. A) sin",
-      "B": "7. B) con",
-      "C": "7. C) para"
+      "A": "A) se amplió",
+      "B": "B) se prolongó",
+      "C": "C) se tardó",
+      "D": "D) se duró"
     },
     "answer": "B",
-    "analysis": "考察动词/名词的介词搭配。名词 alimentación（喂养、供给）源自于动词 alimentar。西班牙语中“用……来给……提供给养/喂养”的搭配为 alimentar algo con algo，此处名词同样保留此介词，即系统的上下文信息补充。因此选 B。"
+    "analysis": "考察近义动词辨析。主语是 la espera（等待），表示“时间的延长、拉长”，自复动词 se prolongó 最为合适；se amplió 侧重于空间、范围、面积或规模的扩大（如扩大办公室）；tardar（耽误/花费时间）和 durar（持续）在此处的自复用法不符合该句型。因此选 B。"
   },
   {
-    "id": 11,
+    "id": "cloze_2024_01",
     "type": "cloze",
     "category": "EEE-4",
     "year": "2024",
-    "title": "TEXTO 1. (Continuación) Espacio [18]:",
-    "subtitle": "...son solamente ___18___ cuestión de tiempo, pero las emociones...",
-    "audio": "",
-    "options": {
-      "A": "8. A) la",
-      "B": "8. B) un",
-      "C": "8. C) una"
-    },
-    "answer": "C",
-    "analysis": "考察量词与冠词固定搭配。表示“只是时间问题”在西班牙语中的固定习惯表达为 «ser una cuestión de tiempo»。由于 cuestión 是阴性单数名词，故使用不定冠词 una。因此选 C。"
+    "title": "TEXTO 1. Selecciona la opción adecuada para cada uno de los espacios en blanco directamente en el texto:",
+    "article": "1) La calidad de la traducción automática ha mejorado __11__ pasos agigantados en los últimos años gracias a los avances de la inteligencia artificial. Su impacto __12__ la rapidez y eficiencia de los servicios de traducción ha puesto __13__ la mesa el debate acerca de la supervivencia de __14__ profesión. Pero ¿puede la inteligencia artificial en el momento actual superar a la traducción humana? __15__ las fortalezas de la traducción automática se encuentra su送 potencial para producir un elevado volumen de traducciones en un tiempo récord; entre sus debilidades, los errores __16__ fallos del algoritmo (算法), las pérdidas contextuales y la ausencia de emociones. La resolución de los fallos técnicos y la alimentación del sistema __17__ información contextual son solamente __18__ cuestión de tiempo, pero las emociones son el talón de Aquiles de la traducción automática y una de las herramientas más poderosas del traductor humano frente a los avances de la inteligencia artificial.",
+    "blanks": [
+      {
+        "number": "11",
+        "options": { "A": "a", "B": "de", "C": "entre" },
+        "answer": "A",
+        "analysis": "考察固定短语搭配。西语中表示“大步流星地”、“突飞猛进地”固定副词短语为 «a pasos agigantados»，介词固定使用 a。故选 A。"
+      },
+      {
+        "number": "12",
+        "options": { "A": "en", "B": "hacia", "C": "para" },
+        "answer": "A",
+        "analysis": "考察介词搭配。名词 impacto（影响）后面习惯上与介词 en 搭配，表示“对……带来的影响/冲击” (impacto en algo)。故选 A。"
+      },
+      {
+        "number": "13",
+        "options": { "A": "a", "B": "ante", "C": "sobre" },
+        "answer": "C",
+        "analysis": "考察固定动词短语。表示“把……摆上台面/提起讨论”的西语经典习语为 «poner sobre la mesa algo»。故选 C。"
+      },
+      {
+        "number": "14",
+        "options": { "A": "/ (无冠词)", "B": "la", "C": "una" },
+        "answer": "B",
+        "analysis": "考察冠词用法。此处的“职业”特指前文一直在谈论的“翻译职业”（la profesión de traducción），属于特定概念，故使用定冠词 la。故选 B。"
+      },
+      {
+        "number": "15",
+        "options": { "A": "Con", "B": "En", "C": "Entre" },
+        "answer": "C",
+        "analysis": "考察空间/范围介词。根据后半句的复数名词 las fortalezas（诸多优势），可以确定这里表达“在这些优势当中，包括……”，用 Entre 最符合逻辑。故选 C。"
+      },
+      {
+        "number": "16",
+        "options": { "A": "contra", "B": "en", "C": "por" },
+        "answer": "C",
+        "analysis": "考察介词逻辑。这里的“算法错误”指的是“由算法所导致的错误”，用介词 por 引导原因（los errores causados por los fallos del algoritmo）。故选 C。"
+      },
+      {
+        "number": "17",
+        "options": { "A": "sin", "B": "con", "C": "para" },
+        "answer": "B",
+        "analysis": "考察动词/名词的介词搭配。名词 alimentación（喂养、供给）源自于动词 alimentar。西语中“用某物给某物提供补给”的搭配为 alimentar algo con algo。故选 B。"
+      },
+      {
+        "number": "18",
+        "options": { "A": "la", "B": "un", "C": "una" },
+        "answer": "C",
+        "analysis": "考察固定搭配。表示“只是时间问题”在西语中的固定习惯表达为 «ser una cuestión de tiempo»。由于 cuestión 是阴性单数名词，故使用不定冠词 una。故选 C。"
+      }
+    ]
+  },
+  {
+    "id": "cloze_2024_02",
+    "type": "cloze",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "TEXTO 2. Selecciona la opción adecuada para cada uno de los espacios en blanco directamente en el texto:",
+    "article": "2) El realismo mágico es un tipo de narrativa __19__ la cual lo extraño y lo peculiar se presenta como algo cotidiano. O mejor dicho, es __20__ narración basada en la observation de la realidad, donde tienen cabida singularidades, peculiaridades y extrañezas dentro de __21__ normalidad.<br><br>Esa realidad es posible en un contexto: Latinoamérica, donde se comunican, enfrentan y alimentan mutuamente el pensamiento simbólico y el pensamiento técnico modernizador, fruto de una historia vertiginosa signada __22__ la yuxtaposición cultural, el mestizaje y la patente heterogeneidad.<br><br>Uslar Pietri insiste __23__ separar conceptualmente el realismo mágico latinoamericano __24__ otras estéticas aparentemente similares. Incluso, se aparta de los que ven un antecedente __25__ obras como Las mil y una noches. Para el escritor venezolano, el realismo mágico no es una sustitución de la realidad __26__ un mundo alterno, como en el ejemplo citado.",
+    "blanks": [
+      {
+        "number": "19",
+        "options": { "A": "a", "B": "en", "C": "sobre" },
+        "answer": "B",
+        "analysis": "考察关系代词前的介词搭配。关系代词 la cual 指代前面的 narrativa，表达在叙事类型“之中”怪异与独特被表现为日常，因此使用介词 en。故选 B。"
+      },
+      {
+        "number": "20",
+        "options": { "A": "una", "B": "/", "C": "la" },
+        "answer": "A",
+        "analysis": "考察冠词用法。此处是对名词进行定义的一般性修饰，意为“或者确切地说，它是一种基于对现实观察的叙事”，第一次提及新概念使用阴性不定冠词 una。故选 A。"
+      },
+      {
+        "number": "21",
+        "options": { "A": "/", "B": "la", "C": "una" },
+        "answer": "B",
+        "analysis": "考察固定介词短语。西语中“在……之内”固定复合介词为 «dentro de»。后接抽象名词 normalidad（正常状态）时，习惯上必须带上定冠词 la，即 dentro de la normalidad。故选 B。"
+      },
+      {
+        "number": "22",
+        "options": { "A": "ante", "B": "hacia", "C": "por" },
+        "answer": "C",
+        "analysis": "考察分词的介词搭配。过去分词 signado/a 意为“被打上烙印的”，通常由介词 por 来引导原因（signada por la yuxtaposición = 被文化并置赋予特征）。故选 C。"
+      },
+      {
+        "number": "23",
+        "options": { "A": "para", "B": "por", "C": "en" },
+        "answer": "C",
+        "analysis": "考察动词固定后接介词。西语动词 insistir（坚持、强调）后接原形动词的固定搭配为 «insistir en hacer algo»。故选 C。"
+      },
+      {
+        "number": "24",
+        "options": { "A": "de", "B": "entre", "C": "por" },
+        "answer": "A",
+        "analysis": "考察动词介词搭配。动词 separar（把……分开/区别开）的经典搭配为 «separar algo de algo»（将某物与另一物分开）。故选 A。"
+      },
+      {
+        "number": "25",
+        "options": { "A": "/", "B": "en", "C": "para" },
+        "answer": "B",
+        "analysis": "考察介词逻辑语义。这里句子表达“在诸如《一千零一夜》这样的作品【中】看到前车之鉴/先例”，用介词 en 表示空间范围。故选 B。"
+      },
+      {
+        "number": "26",
+        "options": { "A": "por", "B": "con", "C": "de" },
+        "answer": "A",
+        "analysis": "考察名词与介词搭配。名词 sustitución（替代）习惯上用介词 por 来引出被替换掉的目标（sustitución de A por B = 用 B 替代 A）。故选 Por。"
+      }
+    ]
   }
 ]
-  

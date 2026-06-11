@@ -10,19 +10,29 @@
         h1 { text-align: center; color: #2c3e50; font-size: 28px; margin-bottom: 5px; }
         .subtitle { text-align: center; color: #7f8c8d; margin-bottom: 30px; }
         
-        /* 筛选盒样式：改为了多项排列 */
+        /* 筛选盒样式：升级为三级联动排列 */
         .filter-box { background: #f1f2f6; padding: 15px 20px; border-radius: 8px; margin-bottom: 25px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
         .filter-item { display: flex; align-items: center; gap: 8px; }
         .filter-box select { padding: 8px 15px; border-radius: 4px; border: 1px solid #ccc; font-size: 14px; background-color: white; }
         
+        /* 基础单选题排版 */
         .question-item { margin-bottom: 35px; padding-bottom: 25px; border-bottom: 1px solid #eceff1; }
         .question-title { font-weight: bold; font-size: 16px; color: #2c3e50; line-height: 1.5; }
         .question-sub { font-style: italic; color: #57606f; margin: 10px 0 15px 0; padding-left: 15px; border-left: 3px solid #ced6e0; }
-        .audio-player { margin: 12px 0; display: block; width: 100%; max-width: 400px; }
         .options { list-style: none; padding: 0; margin: 15px 0; }
         .options li { margin: 10px 0; padding: 10px 15px; border: 1px solid #ddd; border-radius: 6px; cursor: pointer; transition: all 0.2s; }
         .options li:hover { background-color: #f1f2f6; border-color: #3498db; }
         .options input { margin-right: 12px; transform: scale(1.1); }
+        
+        /* 完形填空专属美化排版 */
+        .cloze-container { background-color: #fafafa; border: 1px solid #e0e0e0; padding: 25px; border-radius: 8px; line-height: 2.2; font-size: 16px; text-align: justify; margin: 20px 0; }
+        .cloze-select { padding: 4px 10px; font-size: 15px; font-weight: bold; color: #2980b9; border: 2px solid #3498db; border-radius: 4px; background-color: #fff; cursor: pointer; margin: 0 5px; transition: all 0.2s; }
+        .cloze-select:hover { background-color: #eaf2f8; }
+        
+        /* 嵌入式反馈与解析样式 */
+        .cloze-analysis-box { margin-top: 25px; padding-top: 15px; border-top: 2px dashed #eceff1; }
+        .cloze-item-feedback { margin: 12px 0; padding: 12px 15px; background: #fff; border-radius: 6px; border-left: 4px solid #ced6e0; display: none; }
+        
         .submit-btn { display: block; width: 100%; padding: 15px; background-color: #1dd1a1; color: white; border: none; border-radius: 6px; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 6px rgba(29,209,161,0.2); }
         .submit-btn:hover { background-color: #10ac84; }
         
@@ -32,7 +42,6 @@
         .modal-score { font-size: 48px; color: #ff6b6b; font-weight: bold; margin: 15px 0; }
         .modal-close { margin-top: 25px; padding: 12px 25px; background: #2f3542; color: white; border: none; border-radius: 6px; cursor: pointer; font-size: 16px; }
         
-        /* 反馈与解析 */
         .feedback { margin-top: 12px; font-weight: bold; font-size: 15px; }
         .correct { color: #10ac84; }
         .wrong { color: #ee5253; }
@@ -48,10 +57,15 @@
     <div class="filter-box">
         <div class="filter-item">
             <label>考试等级：</label>
-            <select id="categoryFilter" onchange="updateTypeOptions()">
+            <select id="categoryFilter" onchange="updateYearOptions()">
                 <option value="EEE-4">专业四级 (EEE-4)</option>
                 <option value="EEE-8">专业八级 (EEE-8)</option>
             </select>
+        </div>
+        <div class="filter-item">
+            <label>考试年份：</label>
+            <select id="yearFilter" onchange="loadQuestions()">
+                </select>
         </div>
         <div class="filter-item">
             <label>考察题型：</label>
@@ -76,54 +90,79 @@
 </div>
 
 <script>
-let allQuestions = []; // 存放从 JSON 加载的所有题目
+let allQuestions = [];
 
-// 专四和专八各自拥有的题型映射（动态改变二级菜单）
+// 各级别固定的题型映射
 const typeMaps = {
     "EEE-4": [
         { value: "all", text: "全部题型" },
-        { value: "listening", text: "听力理解 " },
-        { value: "grammar", text: "单选" },
-        { value: "cloze", text: "完形填空" },
-        { value: "reading", text: "阅读理解" },
-        { value: "translation", text: "翻译 " }
+        { value: "grammar", text: "语法与词汇 (Gramática y Vocabulario)" },
+        { value: "cloze", text: "完形填空 (Cloze)" }
     ],
     "EEE-8": [
         { value: "all", text: "全部题型" },
-        { value: "listening", text: "听力理解 (Comprensión auditiva)" },
-        { value: "grammar", text: "语法与词汇 (Gramática y léxico)" },
-        { value: "reading", text: "阅读理解 (Leer)" },
-        { value: "translation", text: "高端翻译 (Traducción)" }
+        { value: "grammar", text: "语言知识/语法 (Conocimiento de la Lengua)" }
     ]
 };
 
-// 页面加载时自动读取 JSON 数据
 window.onload = function() {
     fetch('./questions.json')
         .then(response => {
-            if (!response.ok) {
-                throw new Error('未找到 questions.json 文件');
-            }
+            if (!response.ok) throw new Error('未找到 questions.json 文件');
             return response.json();
         })
         .then(data => {
             allQuestions = data;
-            updateTypeOptions(); // 1. 先初始化二级菜单
+            updateYearOptions(); // 1. 启动年份联动
         })
         .catch(error => {
-            console.error('加载题库失败:', error);
-            document.getElementById('questionsContainer').innerHTML = `<p style="color:red; font-weight:bold;">题库数据加载失败，请确保 questions.json 格式正确且与网页在同一文件夹下。</p>`;
+            console.error(error);
+            document.getElementById('questionsContainer').innerHTML = `<p style="color:red; font-weight:bold;">题库数据加载失败，请检查 questions.json 文件。</p>`;
         });
 };
 
-// 根据“专四”或“专八”的选择，动态更新“题型”下拉菜单的内容
+// 🌟 核心升级：根据“专四/专八”动态去重提取 json 里存在的年份
+function updateYearOptions() {
+    const category = document.getElementById('categoryFilter').value;
+    const yearSelect = document.getElementById('yearFilter');
+    yearSelect.innerHTML = ''; // 清空原有年份
+    
+    // 过滤出当前等级的所有题目，并提取出它们的年份
+    let years = allQuestions
+        .filter(q => q.category === category)
+        .map(q => q.year);
+        
+    // 使用 Set 进行年份去重，并从大到小排序（让最新年份排在最前面）
+    let uniqueYears = [...new Set(years)].sort((a, b) => b - a);
+    
+    if (uniqueYears.length === 0) {
+        let opt = document.createElement('option');
+        opt.value = "";
+        opt.innerText = "暂无年份数据";
+        yearSelect.appendChild(opt);
+    } else {
+        // 自动加入“全部年份”选项，方便通刷
+        let allOpt = document.createElement('option');
+        allOpt.value = "all";
+        allOpt.innerText = "全部年份";
+        yearSelect.appendChild(allOpt);
+
+        uniqueYears.forEach(year => {
+            let opt = document.createElement('option');
+            opt.value = year;
+            opt.innerText = year + " 年";
+            yearSelect.appendChild(opt);
+        });
+    }
+
+    updateTypeOptions(); // 顺次触发题型更新
+}
+
 function updateTypeOptions() {
     const category = document.getElementById('categoryFilter').value;
     const typeSelect = document.getElementById('typeFilter');
+    typeSelect.innerHTML = '';
     
-    typeSelect.innerHTML = ''; // 清空旧题型
-    
-    // 插入对应级别的新题型选项
     typeMaps[category].forEach(item => {
         let opt = document.createElement('option');
         opt.value = item.value;
@@ -131,78 +170,101 @@ function updateTypeOptions() {
         typeSelect.appendChild(opt);
     });
     
-    loadQuestions(); // 联动触发：刷新题目列表
+    loadQuestions(); // 联动触发：最终渲染题目
 }
 
-// 根据 级别 + 题型 双重条件动态渲染题目
+// 🌟 核心升级：基于 等级 + 年份 + 题型 三重条件共同过滤
 function loadQuestions() {
     const selectedCategory = document.getElementById('categoryFilter').value;
+    const selectedYear = document.getElementById('yearFilter').value;
     const selectedType = document.getElementById('typeFilter').value;
     const container = document.getElementById('questionsContainer');
-    container.innerHTML = ''; // 清空页面
+    container.innerHTML = '';
     
-    // 核心过滤逻辑：级别必须对上；题型如果不是 "all"，则题型也必须对上
+    // 三重联合过滤逻辑
     const filtered = allQuestions.filter(q => {
         const matchCategory = q.category === selectedCategory;
+        const matchYear = (selectedYear === 'all') || (q.year === selectedYear);
         const matchType = (selectedType === 'all') || (q.type === selectedType);
-        return matchCategory && matchType;
+        return matchCategory && matchYear && matchType;
     });
     
     if(filtered.length === 0) {
-        container.innerHTML = '<p style="color:#7f8c8d; text-align:center; padding: 20px;">该题型下暂无试题，请等待老师录入。</p>';
+        container.innerHTML = '<p style="color:#7f8c8d; text-align:center; padding: 20px;">该筛选条件下暂无试题，请等待老师录入。</p>';
         document.getElementById('submitBtn').style.display = 'none';
         return;
     }
 
     filtered.forEach((q, index) => {
-        const qNum = index + 1;
-        let html = `
-            <div class="question-item" data-id="${q.id}" data-ans="${q.answer}">
-                <div class="question-title">${qNum}. ${q.title}</div>
-        `;
-        
-        if (q.subtitle) {
-            html += `<div class="question-sub">${q.subtitle}</div>`;
-        }
-        
-        if (q.audio) {
-            html += `<audio controls src="${q.audio}" class="audio-player" controlsList="nodownload"></audio>`;
-        }
-        
-        html += `<ul class="options">`;
-        for (let key in q.options) {
-            html += `
-                <li>
-                    <label style="display:block; cursor:pointer;">
-                        <input type="radio" name="q_${q.id}" value="${key}"> ${q.options[key]}
-                    </label>
-                </li>
+        // 完形填空结构渲染
+        if (q.type === 'cloze' && q.article) {
+            let html = `
+                <div class="question-item cloze-block" data-id="${q.id}" data-is-cloze="true">
+                    <div class="question-title">${index + 1}. [${q.year}年] ${q.title}</div>
+                    <div class="cloze-container">
             `;
-        }
-        html += `</ul>`;
-        
-        html += `
-                <div class="feedback" id="feedback_${q.id}"></div>
-                <div class="analysis" id="analysis_${q.id}">
-                    <strong>【正确答案】</strong> ${q.answer}<br><br>
-                    <strong>【考点解析】</strong> ${q.analysis}
+            
+            let articleText = q.article;
+            q.blanks.forEach(blank => {
+                let selectHtml = `
+                    <select class="cloze-select" id="cloze_select_${q.id}_${blank.number}" data-number="${blank.number}" data-ans="${blank.answer}">
+                        <option value="">(${blank.number})</option>
+                `;
+                for (let key in blank.options) {
+                    selectHtml += `<option value="${key}">${key}) ${blank.options[key]}</option>`;
+                }
+                selectHtml += `</select>`;
+                
+                articleText = articleText.replace(`__${blank.number}__`, selectHtml);
+            });
+            
+            html += articleText + `</div><div class="cloze-analysis-box">`;
+            q.blanks.forEach(blank => {
+                html += `
+                    <div class="cloze-item-feedback" id="cloze_feedback_${q.id}_${blank.number}">
+                        <strong>[空格 ${blank.number}]</strong> <span class="status-span"></span><br>
+                        <strong>【正确答案】</strong> ${blank.answer}<br>
+                        <strong>【考点解析】</strong> ${blank.analysis}
+                    </div>
+                `;
+            });
+            html += `</div></div>`;
+            container.innerHTML += html;
+            
+        } else {
+            // 基础单选题渲染
+            let html = `
+                <div class="question-item standard-block" data-id="${q.id}" data-ans="${q.answer}" data-is-cloze="false">
+                    <div class="question-title">${index + 1}. [${q.year}年] ${q.title}</div>
+                    ${q.subtitle ? `<div class="question-sub">${q.subtitle}</div>` : ''}
+                    <ul class="options">
+            `;
+            for (let key in q.options) {
+                html += `<li><label style="display:block; cursor:pointer;"><input type="radio" name="q_${q.id}" value="${key}"> ${q.options[key]}</label></li>`;
+            }
+            html += `
+                    </ul>
+                    <div class="feedback" id="feedback_${q.id}"></div>
+                    <div class="analysis" id="analysis_${q.id}">
+                        <strong>【正确答案】</strong> ${q.answer}<br><br>
+                        <strong>【考点解析】</strong> ${q.analysis}
+                    </div>
                 </div>
-            </div>
-        `;
-        
-        container.innerHTML += html;
+            `;
+            container.innerHTML += html;
+        }
     });
     
     document.getElementById('submitBtn').style.display = 'block';
 }
 
-// 阅卷逻辑
 function checkAnswers() {
-    const displayedQuestions = document.querySelectorAll('.question-item');
-    let total = displayedQuestions.length;
+    let totalItems = 0;
     let correctCount = 0;
-    
-    displayedQuestions.forEach(q => {
+
+    const standardBlocks = document.querySelectorAll('.standard-block');
+    standardBlocks.forEach(q => {
+        totalItems++;
         const id = q.getAttribute('data-id');
         const correctAns = q.getAttribute('data-ans');
         const selectedOpt = q.querySelector(`input[name="q_${id}"]:checked`);
@@ -210,7 +272,6 @@ function checkAnswers() {
         const analysisDiv = document.getElementById(`analysis_${id}`);
         
         analysisDiv.style.display = 'block';
-        
         if (!selectedOpt) {
             feedbackDiv.innerHTML = `<span class="wrong">⚠️ 未答题！正确答案是 ${correctAns}</span>`;
         } else if (selectedOpt.value === correctAns) {
@@ -220,8 +281,37 @@ function checkAnswers() {
             feedbackDiv.innerHTML = `<span class="wrong">× 回答错误。你的选择: ${selectedOpt.value}</span>`;
         }
     });
+
+    const clozeBlocks = document.querySelectorAll('.cloze-block');
+    clozeBlocks.forEach(block => {
+        const qId = block.getAttribute('data-id');
+        const selects = block.querySelectorAll('.cloze-select');
+        
+        selects.forEach(select => {
+            totalItems++;
+            const blankNumber = select.getAttribute('data-number');
+            const correctAns = select.getAttribute('data-ans');
+            const userAns = select.value;
+            const feedbackBox = document.getElementById(`cloze_feedback_${qId}_${blankNumber}`);
+            const statusSpan = feedbackBox.querySelector('.status-span');
+            
+            feedbackBox.style.display = 'block';
+            
+            if (userAns === '') {
+                statusSpan.innerHTML = `<span class="wrong">❌ 未选择答案！</span>`;
+                select.style.borderColor = '#ee5253';
+            } else if (userAns === correctAns) {
+                correctCount++;
+                statusSpan.innerHTML = `<span class="correct">✓ 回答正确！</span>`;
+                select.style.borderColor = '#10ac84';
+            } else {
+                statusSpan.innerHTML = `<span class="wrong">× 回答错误。你的选择: ${userAns}</span>`;
+                select.style.borderColor = '#ee5253';
+            }
+        });
+    });
     
-    let score = Math.round((correctCount / total) * 100);
+    let score = totalItems > 0 ? Math.round((correctCount / totalItems) * 100) : 0;
     document.getElementById('modalScoreText').innerText = `${score} 分`;
     document.getElementById('scoreModal').style.display = 'flex';
 }
