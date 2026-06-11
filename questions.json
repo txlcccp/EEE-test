@@ -1,0 +1,179 @@
+[
+  {
+    "id": 1,
+    "type": "grammar",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "Lo siento, ______ llamarte para confirmar si el horario era adecuado.",
+    "audio": "",
+    "options": {
+      "A": "A) me olvidé",
+      "B": "B) se me olvidó",
+      "C": "C) me lo olvidó",
+      "D": "D) me lo olvidé"
+    },
+    "answer": "B",
+    "analysis": "利益与格，因此选B。"
+  },
+  {
+    "id": 2,
+    "type": "grammar",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "Oye, te cuento mis secretos porque sé que eres muy ______.",
+    "audio": "",
+    "options": {
+      "A": "A) descrito",
+      "B": "B) descreído",
+      "C": "C) discreto",
+      "D": "D) dispuesto"
+    },
+    "answer": "C",
+    "analysis": "discreto adj. 谨慎的；不张扬的；能保守秘密的。"
+  },
+  {
+   "id":3,
+    "type": "grammar",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "______ deseen el puesto de trabajo tendrán que presentar su currículum vitae antes del 15 de este mes.",
+    "audio": "",
+    "options": {
+      "A": "A) Todos",
+      "B": "B) Cualesquiera",
+      "C": "C) Quienes",
+      "D": "D) Los cuales"
+    },
+    "answer": "C",
+    "analysis": "这里的 Quienes 是没有明确先行词的关系代词，相当于Las personas que。它既指人，又能直接引导关系从句，因此后面可以直接接deseen."
+  },
+  {
+    "id": 4,
+    "type": "cloze",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "TEXTO 1. Selecciona la opción adecuada para cada uno de los espacios en blanco (11-18):",
+    "subtitle": "La calidad de la traducción automática ha mejorado ___1___ pasos agigantados en los últimos años gracias a los avances de la inteligencia artificial. Su impacto ___2___ la rapidez y eficiencia de los servicios de traducción ha puesto ___3___ la mesa el debate acerca de la supervivencia de ___4___ profesión. Pero ¿puede la inteligencia artificial en el momento actual superar a la traducción humana? ___5___ las fortalezas de la traducción automática se encuentra su potencial para producir un elevado volumen de traducciones en un tiempo récord; entre sus debilidades, los errores ___6___ fallos del algoritmo (算法), las pérdidas contextuales y la ausencia de emociones. La resolución de los fallos técnicos y la alimentación del sistema ___7___ información contextual son solamente ___8___ cuestión de tiempo, pero las emociones son el talón de Aquiles de la traducción automática y una de las herramientas más poderosas del traductor humano frente a los avances de la inteligencia artificial.",
+    "audio": "",
+    "options": {
+      "A": "1. A) a",
+      "B": "1. B) de",
+      "C": "1. C) entre"
+    },
+    "answer": "A",
+    "analysis": "考察固定短语。西语中表示“大步流星地”、“突飞猛进地”固定副词短语为 «a pasos agigantados»，介词固定使用 a。因此选 A。"
+  },
+  {
+    "id": 5,
+    "type": "cloze",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "TEXTO 1. (Continuación) Espacio [12]:",
+    "subtitle": "Su impacto ___12___ la rapidez y eficiencia de los servicios de traducción ha puesto ___13___ la mesa...",
+    "audio": "",
+    "options": {
+      "A": "2. A) en",
+      "B": "2. B) hacia",
+      "C": "2. C) para"
+    },
+    "answer": "A",
+    "analysis": "考察介词搭配。名词 impacto（影响）后面习惯上与介词 en 搭配，表示“对……带来的影响/冲击” (impacto en algo)。因此选 A。"
+  },
+  {
+    "id": 6,
+    "type": "cloze",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "TEXTO 1. (Continuación) Espacio [13]:",
+    "subtitle": "...ha puesto ___13___ la mesa el debate acerca de la supervivencia...",
+    "audio": "",
+    "options": {
+      "A": "3. A) a",
+      "B": "3. B) ante",
+      "C": "3. C) sobre"
+    },
+    "answer": "C",
+    "analysis": "考察固定动词短语。表示“把……摆上台面/提起讨论”的西语经典习语为 «poner sobre la mesa algo»（直译：放在桌子上）。因此选 C。"
+  },
+  {
+    "id": 7,
+    "type": "cloze",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "TEXTO 1. (Continuación) Espacio [14]:",
+    "subtitle": "...el debate acerca de la supervivencia de ___4___ profesión.",
+    "audio": "",
+    "options": {
+      "A": "4. A) / (无冠词)",
+      "B": "4. B) la",
+      "C": "4. C) una"
+    },
+    "answer": "B",
+    "analysis": "考察冠词用法。此处的“职业”特指前文一直在谈论的“翻译职业”（la profesión de traducción），属于特定概念，故使用定冠词 la。因此选 B。"
+  },
+  {
+    "id": 8,
+    "type": "cloze",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "TEXTO 1. (Continuación) Espacio [15]:",
+    "subtitle": "___5___ las fortalezas de la traducción automática se encuentra su potencial...",
+    "audio": "",
+    "options": {
+      "A": "5. A) Con",
+      "B": "5. B) En",
+      "C": "5. C) Entre"
+    },
+    "answer": "C",
+    "analysis": "考察空间/范围介词。根据后半句的复数名词 las fortalezas（诸多优势）以及动词 se encuentra（位于……之中），可以确定这里表达“在这些优势当中，包括……”，后文也用了 entre sus debilidades 进行句式对应，故选 Entre。因此选 C。"
+  },
+  {
+    "id": 9,
+    "type": "cloze",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "TEXTO 1. (Continuación) Espacio [16]:",
+    "subtitle": "...entre sus debilidades, los errores ___16___ fallos del algoritmo (算法)...",
+    "audio": "",
+    "options": {
+      "A": "6. A) contra",
+      "B": "6. B) en",
+      "C": "6. C) por"
+    },
+    "answer": "C",
+    "analysis": "考察介词逻辑。这里的“算法错误”指的是“由算法所导致的错误”，用介词 por 引导逻辑施事者或原因（los errores causados por los fallos del algoritmo）。因此选 C。"
+  },
+  {
+    "id": 10,
+    "type": "cloze",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "TEXTO 1. (Continuación) Espacio [17]:",
+    "subtitle": "La resolución de los fallos técnicos y la alimentación del sistema ___17___ información contextual...",
+    "audio": "",
+    "options": {
+      "A": "7. A) sin",
+      "B": "7. B) con",
+      "C": "7. C) para"
+    },
+    "answer": "B",
+    "analysis": "考察动词/名词的介词搭配。名词 alimentación（喂养、供给）源自于动词 alimentar。西班牙语中“用……来给……提供给养/喂养”的搭配为 alimentar algo con algo，此处名词同样保留此介词，即系统的上下文信息补充。因此选 B。"
+  },
+  {
+    "id": 11,
+    "type": "cloze",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "TEXTO 1. (Continuación) Espacio [18]:",
+    "subtitle": "...son solamente ___18___ cuestión de tiempo, pero las emociones...",
+    "audio": "",
+    "options": {
+      "A": "8. A) la",
+      "B": "8. B) un",
+      "C": "8. C) una"
+    },
+    "answer": "C",
+    "analysis": "考察量词与冠词固定搭配。表示“只是时间问题”在西班牙语中的固定习惯表达为 «ser una cuestión de tiempo»。由于 cuestión 是阴性单数名词，故使用不定冠词 una。因此选 C。"
+  }
+]
+  

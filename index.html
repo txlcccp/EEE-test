@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>西班牙语专四专八内部刷题系统</title>
+    <style>
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; background-color: #f8f9fa; color: #333; margin: 0; padding: 20px; }
+        .container { max-width: 850px; margin: 0 auto; background: white; padding: 35px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        h1 { text-align: center; color: #2c3e50; font-size: 28px; margin-bottom: 5px; }
+        .subtitle { text-align: center; color: #7f8c8d; margin-bottom: 30px; }
+        
+        /* 筛选盒样式：改为了多项排列 */
+        .filter-box { background: #f1f2f6; padding: 15px 20px; border-radius: 8px; margin-bottom: 25px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+        .filter-item { display: flex; align-items: center; gap: 8px; }
+        .filter-box select { padding: 8px 15px; border-radius: 4px; border: 1px solid #ccc; font-size: 14px; background-color: white; }
+        
+        .question-item { margin-bottom: 35px; padding-bottom: 25px; border-bottom: 1px solid #eceff1; }
+        .question-title { font-weight: bold; font-size: 16px; color: #2c3e50; line-height: 1.5; }
+        .question-sub { font-style: italic; color: #57606f; margin: 10px 0 15px 0; padding-left: 15px; border-left: 3px solid #ced6e0; }
+        .audio-player { margin: 12px 0; display: block; width: 100%; max-width: 400px; }
+        .options { list-style: none; padding: 0; margin: 15px 0; }
+        .options li { margin: 10px 0; padding: 10px 15px; border: 1px solid #ddd; border-radius: 6px; cursor: pointer; transition: all 0.2s; }
+        .options li:hover { background-color: #f1f2f6; border-color: #3498db; }
+        .options input { margin-right: 12px; transform: scale(1.1); }
+        .submit-btn { display: block; width: 100%; padding: 15px; background-color: #1dd1a1; color: white; border: none; border-radius: 6px; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 6px rgba(29,209,161,0.2); }
+        .submit-btn:hover { background-color: #10ac84; }
+        
+        /* 弹窗 */
+        .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); justify-content: center; align-items: center; z-index: 1000; }
+        .modal-content { background: white; padding: 35px; border-radius: 12px; max-width: 450px; width: 90%; text-align: center; box-shadow: 0 5px 25px rgba(0,0,0,0.2); }
+        .modal-score { font-size: 48px; color: #ff6b6b; font-weight: bold; margin: 15px 0; }
+        .modal-close { margin-top: 25px; padding: 12px 25px; background: #2f3542; color: white; border: none; border-radius: 6px; cursor: pointer; font-size: 16px; }
+        
+        /* 反馈与解析 */
+        .feedback { margin-top: 12px; font-weight: bold; font-size: 15px; }
+        .correct { color: #10ac84; }
+        .wrong { color: #ee5253; }
+        .analysis { background: #f8f9fa; padding: 15px; margin-top: 15px; border-left: 4px solid #1dd1a1; font-size: 14.5px; line-height: 1.6; display: none; border-radius: 0 6px 6px 0; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>西语专业四级 / 八级备考刷题系统</h1>
+    <div class="subtitle">（校内专属教学互动平台）</div>
+
+    <div class="filter-box">
+        <div class="filter-item">
+            <label>考试等级：</label>
+            <select id="categoryFilter" onchange="updateTypeOptions()">
+                <option value="EEE-4">专业四级 (EEE-4)</option>
+                <option value="EEE-8">专业八级 (EEE-8)</option>
+            </select>
+        </div>
+        <div class="filter-item">
+            <label>考察题型：</label>
+            <select id="typeFilter" onchange="loadQuestions()">
+                </select>
+        </div>
+    </div>
+
+    <form id="quizForm">
+        <div id="questionsContainer"></div>
+        <button type="button" id="submitBtn" class="submit-btn" onclick="checkAnswers()" style="display:none;">提交试卷并查看解析</button>
+    </form>
+</div>
+
+<div class="modal" id="scoreModal">
+    <div class="modal-content">
+        <h2>交卷成功！</h2>
+        <div class="modal-score" id="modalScoreText">0分</div>
+        <p style="color: #57606f;">详细的对错反馈和考题解析已在下方解锁，请关闭弹窗后滑动页面查看。</p>
+        <button class="modal-close" onclick="closeModal()">查看错题解析</button>
+    </div>
+</div>
+
+<script>
+let allQuestions = []; // 存放从 JSON 加载的所有题目
+
+// 专四和专八各自拥有的题型映射（动态改变二级菜单）
+const typeMaps = {
+    "EEE-4": [
+        { value: "all", text: "全部题型" },
+        { value: "listening", text: "听力理解 " },
+        { value: "grammar", text: "单选" },
+        { value: "cloze", text: "完形填空" },
+        { value: "reading", text: "阅读理解" },
+        { value: "translation", text: "翻译 " }
+    ],
+    "EEE-8": [
+        { value: "all", text: "全部题型" },
+        { value: "listening", text: "听力理解 (Comprensión auditiva)" },
+        { value: "grammar", text: "语法与词汇 (Gramática y léxico)" },
+        { value: "reading", text: "阅读理解 (Leer)" },
+        { value: "translation", text: "高端翻译 (Traducción)" }
+    ]
+};
+
+// 页面加载时自动读取 JSON 数据
+window.onload = function() {
+    fetch('./questions.json')
+        .then(response => {
+            if (!response.ok) {
+                throw new Error('未找到 questions.json 文件');
+            }
+            return response.json();
+        })
+        .then(data => {
+            allQuestions = data;
+            updateTypeOptions(); // 1. 先初始化二级菜单
+        })
+        .catch(error => {
+            console.error('加载题库失败:', error);
+            document.getElementById('questionsContainer').innerHTML = `<p style="color:red; font-weight:bold;">题库数据加载失败，请确保 questions.json 格式正确且与网页在同一文件夹下。</p>`;
+        });
+};
+
+// 根据“专四”或“专八”的选择，动态更新“题型”下拉菜单的内容
+function updateTypeOptions() {
+    const category = document.getElementById('categoryFilter').value;
+    const typeSelect = document.getElementById('typeFilter');
+    
+    typeSelect.innerHTML = ''; // 清空旧题型
+    
+    // 插入对应级别的新题型选项
+    typeMaps[category].forEach(item => {
+        let opt = document.createElement('option');
+        opt.value = item.value;
+        opt.innerText = item.text;
+        typeSelect.appendChild(opt);
+    });
+    
+    loadQuestions(); // 联动触发：刷新题目列表
+}
+
+// 根据 级别 + 题型 双重条件动态渲染题目
+function loadQuestions() {
+    const selectedCategory = document.getElementById('categoryFilter').value;
+    const selectedType = document.getElementById('typeFilter').value;
+    const container = document.getElementById('questionsContainer');
+    container.innerHTML = ''; // 清空页面
+    
+    // 核心过滤逻辑：级别必须对上；题型如果不是 "all"，则题型也必须对上
+    const filtered = allQuestions.filter(q => {
+        const matchCategory = q.category === selectedCategory;
+        const matchType = (selectedType === 'all') || (q.type === selectedType);
+        return matchCategory && matchType;
+    });
+    
+    if(filtered.length === 0) {
+        container.innerHTML = '<p style="color:#7f8c8d; text-align:center; padding: 20px;">该题型下暂无试题，请等待老师录入。</p>';
+        document.getElementById('submitBtn').style.display = 'none';
+        return;
+    }
+
+    filtered.forEach((q, index) => {
+        const qNum = index + 1;
+        let html = `
+            <div class="question-item" data-id="${q.id}" data-ans="${q.answer}">
+                <div class="question-title">${qNum}. ${q.title}</div>
+        `;
+        
+        if (q.subtitle) {
+            html += `<div class="question-sub">${q.subtitle}</div>`;
+        }
+        
+        if (q.audio) {
+            html += `<audio controls src="${q.audio}" class="audio-player" controlsList="nodownload"></audio>`;
+        }
+        
+        html += `<ul class="options">`;
+        for (let key in q.options) {
+            html += `
+                <li>
+                    <label style="display:block; cursor:pointer;">
+                        <input type="radio" name="q_${q.id}" value="${key}"> ${q.options[key]}
+                    </label>
+                </li>
+            `;
+        }
+        html += `</ul>`;
+        
+        html += `
+                <div class="feedback" id="feedback_${q.id}"></div>
+                <div class="analysis" id="analysis_${q.id}">
+                    <strong>【正确答案】</strong> ${q.answer}<br><br>
+                    <strong>【考点解析】</strong> ${q.analysis}
+                </div>
+            </div>
+        `;
+        
+        container.innerHTML += html;
+    });
+    
+    document.getElementById('submitBtn').style.display = 'block';
+}
+
+// 阅卷逻辑
+function checkAnswers() {
+    const displayedQuestions = document.querySelectorAll('.question-item');
+    let total = displayedQuestions.length;
+    let correctCount = 0;
+    
+    displayedQuestions.forEach(q => {
+        const id = q.getAttribute('data-id');
+        const correctAns = q.getAttribute('data-ans');
+        const selectedOpt = q.querySelector(`input[name="q_${id}"]:checked`);
+        const feedbackDiv = document.getElementById(`feedback_${id}`);
+        const analysisDiv = document.getElementById(`analysis_${id}`);
+        
+        analysisDiv.style.display = 'block';
+        
+        if (!selectedOpt) {
+            feedbackDiv.innerHTML = `<span class="wrong">⚠️ 未答题！正确答案是 ${correctAns}</span>`;
+        } else if (selectedOpt.value === correctAns) {
+            correctCount++;
+            feedbackDiv.innerHTML = `<span class="correct">✓ 回答正确</span>`;
+        } else {
+            feedbackDiv.innerHTML = `<span class="wrong">× 回答错误。你的选择: ${selectedOpt.value}</span>`;
+        }
+    });
+    
+    let score = Math.round((correctCount / total) * 100);
+    document.getElementById('modalScoreText').innerText = `${score} 分`;
+    document.getElementById('scoreModal').style.display = 'flex';
+}
+
+function closeModal() {
+    document.getElementById('scoreModal').style.display = 'none';
+}
+</script>
+</body>
+</html>
