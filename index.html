@@ -6,37 +6,63 @@
     <title>西班牙语专四专八内部刷题系统</title>
     <style>
         body { font-family: 'Helvetica Neue', Arial, sans-serif; background-color: #f8f9fa; color: #333; margin: 0; padding: 20px; }
-        .container { max-width: 850px; margin: 0 auto; background: white; padding: 35px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
-        h1 { text-align: center; color: #2c3e50; font-size: 28px; margin-bottom: 5px; }
-        .subtitle { text-align: center; color: #7f8c8d; margin-bottom: 30px; }
         
-        /* 筛选盒样式：升级为三级联动排列 */
+        /* 登录拦截大门样式 */
+        .login-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, #2c3e50, #3498db); display: flex; justify-content: center; align-items: center; z-index: 2000; }
+        .login-card { background: white; padding: 40px; border-radius: 12px; width: 90%; max-width: 400px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); text-align: center; }
+        .login-card h2 { margin-top: 0; color: #2c3e50; font-size: 24px; }
+        .login-card p { color: #7f8c8d; font-size: 14px; margin-bottom: 25px; }
+        .input-group { margin-bottom: 20px; text-align: left; }
+        .input-group label { display: block; margin-bottom: 6px; font-weight: bold; color: #34495e; font-size: 14px; }
+        .input-group input { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; font-size: 16px; }
+        .login-btn { width: 100%; padding: 12px; background-color: #3498db; color: white; border: none; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer; transition: background 0.2s; }
+        .login-btn:hover { background-color: #2980b9; }
+        .login-error { color: #e74c3c; font-size: 14px; margin-top: 12px; font-weight: bold; display: none; }
+
+        /* 主体内容排版 */
+        .main-content { display: none; } 
+        .container { max-width: 850px; margin: 0 auto; background: white; padding: 35px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .header-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #eceff1; padding-bottom: 15px; margin-bottom: 25px; }
+        h1 { color: #2c3e50; font-size: 24px; margin: 0; }
+        .user-tag { background: #e8f4f8; color: #2980b9; padding: 6px 15px; border-radius: 20px; font-size: 14px; font-weight: bold; }
+        
         .filter-box { background: #f1f2f6; padding: 15px 20px; border-radius: 8px; margin-bottom: 25px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
         .filter-item { display: flex; align-items: center; gap: 8px; }
         .filter-box select { padding: 8px 15px; border-radius: 4px; border: 1px solid #ccc; font-size: 14px; background-color: white; }
         
-        /* 基础单选题排版 */
+        /* 试题包裹基本盘 */
         .question-item { margin-bottom: 35px; padding-bottom: 25px; border-bottom: 1px solid #eceff1; }
         .question-title { font-weight: bold; font-size: 16px; color: #2c3e50; line-height: 1.5; }
-        .question-sub { font-style: italic; color: #57606f; margin: 10px 0 15px 0; padding-left: 15px; border-left: 3px solid #ced6e0; }
+        .question-sub { font-style: italic; color: #57606f; margin: 10px 0 15px 0; padding-left: 15px; border-left: 3px solid #ced6e0; text-align: justify; }
         .options { list-style: none; padding: 0; margin: 15px 0; }
         .options li { margin: 10px 0; padding: 10px 15px; border: 1px solid #ddd; border-radius: 6px; cursor: pointer; transition: all 0.2s; }
         .options li:hover { background-color: #f1f2f6; border-color: #3498db; }
         .options input { margin-right: 12px; transform: scale(1.1); }
         
-        /* 完形填空专属美化排版 */
-        .cloze-container { background-color: #fafafa; border: 1px solid #e0e0e0; padding: 25px; border-radius: 8px; line-height: 2.2; font-size: 16px; text-align: justify; margin: 20px 0; }
-        .cloze-select { padding: 4px 10px; font-size: 15px; font-weight: bold; color: #2980b9; border: 2px solid #3498db; border-radius: 4px; background-color: #fff; cursor: pointer; margin: 0 5px; transition: all 0.2s; }
+        /* 完形填空与大长篇阅读通用高质容器样式 */
+        .cloze-container { background-color: #fafafa; border: 1px solid #e0e0e0; padding: 25px; border-radius: 8px; line-height: 2.3; font-size: 16px; text-align: justify; margin: 20px 0; color: #2c3e50; }
+        
+        /* 🌟 核心升级样式：专门针对长难选项进行折返优化的下拉菜单组件 */
+        .cloze-select { padding: 6px 12px; font-size: 15px; font-weight: bold; color: #2980b9; border: 2px solid #3498db; border-radius: 4px; background-color: #fff; cursor: pointer; margin: 5px 0; max-width: 100%; white-space: normal; height: auto; display: inline-block; word-break: break-word; vertical-align: middle; }
         .cloze-select:hover { background-color: #eaf2f8; }
         
-        /* 嵌入式反馈与解析样式 */
+        /* 单词适当形式填空框 */
+        .cloze-input { width: 110px; padding: 4px 10px; font-size: 16px; font-weight: bold; color: #d35400; border: 2px solid #e67e22; border-radius: 4px; background-color: #fff; text-align: center; margin: 0 5px; outline: none; }
+        
+        /* 嵌入式题干块美化样式 */
+        .reading-select-item { background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #9b59b6; padding: 15px 20px; border-radius: 0 6px 6px 0; margin: 20px 0; line-height: 1.8; }
+        
         .cloze-analysis-box { margin-top: 25px; padding-top: 15px; border-top: 2px dashed #eceff1; }
         .cloze-item-feedback { margin: 12px 0; padding: 12px 15px; background: #fff; border-radius: 6px; border-left: 4px solid #ced6e0; display: none; }
+        
+        /* 主观翻译大文本框排版 */
+        .translation-box { width: 100%; height: 140px; padding: 12px; font-size: 15.5px; border: 2px solid #bdc3c7; border-radius: 6px; resize: vertical; box-sizing: border-box; outline: none; transition: border 0.2s; margin-top: 10px; font-family: inherit; }
+        .translation-box:focus { border-color: #9b59b6; background-color: #fcf3cf; }
+        .translation-feedback { margin-top: 12px; font-weight: bold; color: #9b59b6; font-size: 15px; display: none; }
         
         .submit-btn { display: block; width: 100%; padding: 15px; background-color: #1dd1a1; color: white; border: none; border-radius: 6px; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 6px rgba(29,209,161,0.2); }
         .submit-btn:hover { background-color: #10ac84; }
         
-        /* 弹窗 */
         .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); justify-content: center; align-items: center; z-index: 1000; }
         .modal-content { background: white; padding: 35px; border-radius: 12px; max-width: 450px; width: 90%; text-align: center; box-shadow: 0 5px 25px rgba(0,0,0,0.2); }
         .modal-score { font-size: 48px; color: #ff6b6b; font-weight: bold; margin: 15px 0; }
@@ -45,39 +71,60 @@
         .feedback { margin-top: 12px; font-weight: bold; font-size: 15px; }
         .correct { color: #10ac84; }
         .wrong { color: #ee5253; }
-        .analysis { background: #f8f9fa; padding: 15px; margin-top: 15px; border-left: 4px solid #1dd1a1; font-size: 14.5px; line-height: 1.6; display: none; border-radius: 0 6px 6px 0; }
+        .analysis { background: #f8f9fa; padding: 15px; margin-top: 15px; border-left: 4px solid #1dd1a1; font-size: 14.5px; line-height: 1.6; display: none; border-radius: 0 6px 6px 0; text-align: justify; }
     </style>
 </head>
 <body>
 
-<div class="container">
-    <h1>西语专业四级 / 八级备考刷题系统</h1>
-    <div class="subtitle">（校内专属教学互动平台）</div>
-
-    <div class="filter-box">
-        <div class="filter-item">
-            <label>考试等级：</label>
-            <select id="categoryFilter" onchange="updateYearOptions()">
-                <option value="EEE-4">专业四级 (EEE-4)</option>
-                <option value="EEE-8">专业八级 (EEE-8)</option>
-            </select>
+<div class="login-overlay" id="loginOverlay">
+    <div class="login-card">
+        <h2>西班牙语专业内部刷题网</h2>
+        <p>校内专属备考平台，请输入您的学号/工号登录</p>
+        <div class="input-group">
+            <label for="username">学号 / 教工号：</label>
+            <input type="text" id="username" placeholder="请输入纯数字学号或工号">
         </div>
-        <div class="filter-item">
-            <label>考试年份：</label>
-            <select id="yearFilter" onchange="loadQuestions()">
-                </select>
+        <div class="input-group">
+            <label for="password">校内通用密码：</label>
+            <input type="password" id="password" placeholder="请输入系统通用密码">
         </div>
-        <div class="filter-item">
-            <label>考察题型：</label>
-            <select id="typeFilter" onchange="loadQuestions()">
-                </select>
-        </div>
+        <button type="button" class="login-btn" onclick="handleLogin()">验证并进入系统</button>
+        <div class="login-error" id="loginError">⚠️ 密码错误或用户名不是有效的纯数字学号/工号！</div>
     </div>
+</div>
 
-    <form id="quizForm">
-        <div id="questionsContainer"></div>
-        <button type="button" id="submitBtn" class="submit-btn" onclick="checkAnswers()" style="display:none;">提交试卷并查看解析</button>
-    </form>
+<div class="main-content" id="mainContent">
+    <div class="container">
+        <div class="header-bar">
+            <h1>西语专业四级 / 八级备考刷题系统</h1>
+            <div class="user-tag" id="userTag">👤 用户: </div>
+        </div>
+
+        <div class="filter-box">
+            <div class="filter-item">
+                <label>考试等级：</label>
+                <select id="categoryFilter" onchange="updateYearOptions()">
+                    <option value="EEE-4">专业四级 (EEE-4)</option>
+                    <option value="EEE-8">专业八级 (EEE-8)</option>
+                </select>
+            </div>
+            <div class="filter-item">
+                <label>考试年份：</label>
+                <select id="yearFilter" onchange="loadQuestions()">
+                    </select>
+            </div>
+            <div class="filter-item">
+                <label>考察题型：</label>
+                <select id="typeFilter" onchange="loadQuestions()">
+                    </select>
+            </div>
+        </div>
+
+        <form id="quizForm">
+            <div id="questionsContainer"></div>
+            <button type="button" id="submitBtn" class="submit-btn" onclick="checkAnswers()" style="display:none;">提交试卷并查看解析</button>
+        </form>
+    </div>
 </div>
 
 <div class="modal" id="scoreModal">
@@ -92,12 +139,15 @@
 <script>
 let allQuestions = [];
 
-// 各级别固定的题型映射
 const typeMaps = {
     "EEE-4": [
         { value: "all", text: "全部题型" },
+        { value: "listening", text: "听力理解 (Comprensión Auditiva)" },
         { value: "grammar", text: "语法与词汇 (Gramática y Vocabulario)" },
-        { value: "cloze", text: "完形填空 (Cloze)" }
+        { value: "cloze", text: "完形填空 (Cloze)" },
+        { value: "form-filling", text: "单词适当形式填空 (Forma Correcta)" },
+        { value: "reading", text: "阅读理解 (Lectura)" },
+        { value: "translation", text: "真题翻译 (Traducción)" }
     ],
     "EEE-8": [
         { value: "all", text: "全部题型" },
@@ -105,75 +155,72 @@ const typeMaps = {
     ]
 };
 
-window.onload = function() {
+function handleLogin() {
+    const userVal = document.getElementById('username').value.trim();
+    const passVal = document.getElementById('password').value.trim();
+    const errorDiv = document.getElementById('loginError');
+
+    const isPureNumbers = /^\d+$/.test(userVal);
+    const isCorrectPassword = (passVal === "Sduesp2026");
+
+    if (userVal !== "" && isPureNumbers && isCorrectPassword) {
+        document.getElementById('loginOverlay').style.display = 'none';
+        document.getElementById('mainContent').style.display = 'block';
+        document.getElementById('userTag').innerText = `👤 用户: ${userVal}`;
+        initSystem();
+    } else {
+        errorDiv.style.display = 'block';
+    }
+}
+
+function initSystem() {
     fetch('./questions.json')
         .then(response => {
             if (!response.ok) throw new Error('未找到 questions.json 文件');
             return response.json();
         })
         .then(data => {
-            allQuestions = data;
-            updateYearOptions(); // 1. 启动年份联动
+            // 展开意外嵌套的题目数组，避免部分题目无法被筛选
+            allQuestions = data.flat(Infinity);
+            updateYearOptions();
         })
         .catch(error => {
             console.error(error);
-            document.getElementById('questionsContainer').innerHTML = `<p style="color:red; font-weight:bold;">题库数据加载失败，请检查 questions.json 文件。</p>`;
+            document.getElementById('questionsContainer').innerHTML = `<p style="color:red; font-weight:bold;">题库数据加载失败，请检查 questions.json 文件是否在同级目录下。</p>`;
         });
-};
+}
 
-// 🌟 核心升级：根据“专四/专八”动态去重提取 json 里存在的年份
+window.onload = function() { };
+
 function updateYearOptions() {
     const category = document.getElementById('categoryFilter').value;
     const yearSelect = document.getElementById('yearFilter');
-    yearSelect.innerHTML = ''; // 清空原有年份
+    yearSelect.innerHTML = '';
     
-    // 过滤出当前等级的所有题目，并提取出它们的年份
-    let years = allQuestions
-        .filter(q => q.category === category)
-        .map(q => q.year);
-        
-    // 使用 Set 进行年份去重，并从大到小排序（让最新年份排在最前面）
+    let years = allQuestions.filter(q => q.category === category).map(q => q.year);
     let uniqueYears = [...new Set(years)].sort((a, b) => b - a);
     
     if (uniqueYears.length === 0) {
-        let opt = document.createElement('option');
-        opt.value = "";
-        opt.innerText = "暂无年份数据";
-        yearSelect.appendChild(opt);
+        let opt = document.createElement('option'); opt.value = ""; opt.innerText = "暂无年份数据"; yearSelect.appendChild(opt);
     } else {
-        // 自动加入“全部年份”选项，方便通刷
-        let allOpt = document.createElement('option');
-        allOpt.value = "all";
-        allOpt.innerText = "全部年份";
-        yearSelect.appendChild(allOpt);
-
+        let allOpt = document.createElement('option'); allOpt.value = "all"; allOpt.innerText = "全部年份"; yearSelect.appendChild(allOpt);
         uniqueYears.forEach(year => {
-            let opt = document.createElement('option');
-            opt.value = year;
-            opt.innerText = year + " 年";
-            yearSelect.appendChild(opt);
+            let opt = document.createElement('option'); opt.value = year; opt.innerText = year + " 年"; yearSelect.appendChild(opt);
         });
     }
-
-    updateTypeOptions(); // 顺次触发题型更新
+    updateTypeOptions();
 }
 
 function updateTypeOptions() {
     const category = document.getElementById('categoryFilter').value;
     const typeSelect = document.getElementById('typeFilter');
     typeSelect.innerHTML = '';
-    
     typeMaps[category].forEach(item => {
-        let opt = document.createElement('option');
-        opt.value = item.value;
-        opt.innerText = item.text;
-        typeSelect.appendChild(opt);
+        let opt = document.createElement('option'); opt.value = item.value; opt.innerText = item.text; typeSelect.appendChild(opt);
     });
-    
-    loadQuestions(); // 联动触发：最终渲染题目
+    loadQuestions();
 }
 
-// 🌟 核心升级：基于 等级 + 年份 + 题型 三重条件共同过滤
 function loadQuestions() {
     const selectedCategory = document.getElementById('categoryFilter').value;
     const selectedYear = document.getElementById('yearFilter').value;
@@ -181,12 +228,8 @@ function loadQuestions() {
     const container = document.getElementById('questionsContainer');
     container.innerHTML = '';
     
-    // 三重联合过滤逻辑
     const filtered = allQuestions.filter(q => {
-        const matchCategory = q.category === selectedCategory;
-        const matchYear = (selectedYear === 'all') || (q.year === selectedYear);
-        const matchType = (selectedType === 'all') || (q.type === selectedType);
-        return matchCategory && matchYear && matchType;
+        return q.category === selectedCategory && (selectedYear === 'all' || q.year === selectedYear) && (selectedType === 'all' || q.type === selectedType);
     });
     
     if(filtered.length === 0) {
@@ -196,33 +239,93 @@ function loadQuestions() {
     }
 
     filtered.forEach((q, index) => {
-        // 完形填空结构渲染
-        if (q.type === 'cloze' && q.article) {
+        // 1. 主观真题翻译题分支
+        if (q.type === 'translation') {
             let html = `
-                <div class="question-item cloze-block" data-id="${q.id}" data-is-cloze="true">
+                <div class="question-item translation-block" data-id="${q.id}">
                     <div class="question-title">${index + 1}. [${q.year}年] ${q.title}</div>
+                    <div class="question-sub" style="font-size: 16px; border-left-color: #9b59b6; line-height: 1.8; color: #2c3e50;">${q.subtitle}</div>
+                    <textarea class="translation-box" placeholder="请在此处输入您的翻译作答文本，完成后提交试卷即可对照参考译文..."></textarea>
+                    <div class="translation-feedback" id="trans_feed_${q.id}">📝 已提交作答，请在下方对照参考译文与扣分要点：</div>
+                    <div class="analysis" id="analysis_${q.id}" style="border-left-color: #9b59b6;">
+                        ${q.analysis}
+                    </div>
+                </div>
+            `;
+            container.innerHTML += html;
+        }
+        // 2. 听力听写题：归入 listening 模块，同时保留文本输入框
+        else if (
+            q.type === 'listening' &&
+            !q.article &&
+            (!q.options || Object.keys(q.options).length === 0)
+        ) {
+            let html = `
+                <div class="question-item translation-block" data-id="${q.id}">
+                    <div class="question-title">${index + 1}. [${q.year}年] ${q.title}</div>
+
+                    ${q.audio ? `
+                        <div style="margin: 15px 0; background: #f1f2f6; padding: 12px; border-radius: 6px; display: flex; align-items: center; gap: 10px;">
+                            <span style="font-size: 14px; font-weight: bold; color: #2c3e50;">🎧 听力音频中心：</span>
+                            <audio controls src="${q.audio}" style="flex: 1; height: 32px;"></audio>
+                        </div>
+                    ` : ''}
+
+                    ${q.subtitle ? `<div class="question-sub">${q.subtitle}</div>` : ''}
+                    <textarea class="translation-box" placeholder="请在此处输入听写内容，完成后提交试卷并对照标准文本..."></textarea>
+                    <div class="translation-feedback" id="trans_feed_${q.id}">📝 已提交，请在下方对照标准文本与评分要点：</div>
+                    <div class="analysis" id="analysis_${q.id}">
+                        ${q.analysis}
+                    </div>
+                </div>
+            `;
+            container.innerHTML += html;
+        }
+        // 3. 完形填空、单词填空、阅读下拉题和听力下拉题的统一交互分支
+        else if (
+            (
+                q.type === 'cloze' ||
+                q.type === 'form-filling' ||
+                q.type === 'reading' ||
+                q.type === 'listening'
+            ) &&
+            q.article &&
+            Array.isArray(q.blanks)
+        ) {
+            let html = `
+                <div class="question-item interactive-block" data-id="${q.id}" data-type="${q.type}">
+                    <div class="question-title">${index + 1}. [${q.year}年] ${q.title}</div>
+                    
+                    ${q.audio ? `
+                        <div style="margin: 15px 0; background: #f1f2f6; padding: 12px; border-radius: 6px; display: flex; align-items: center; gap: 10px;">
+                            <span style="font-size: 14px; font-weight: bold; color: #2c3e50;">🎧 听力音频中心：</span>
+                            <audio controls src="${q.audio}" style="flex: 1; height: 32px;"></audio>
+                        </div>
+                    ` : ''}
+                    
                     <div class="cloze-container">
             `;
-            
             let articleText = q.article;
             q.blanks.forEach(blank => {
-                let selectHtml = `
-                    <select class="cloze-select" id="cloze_select_${q.id}_${blank.number}" data-number="${blank.number}" data-ans="${blank.answer}">
-                        <option value="">(${blank.number})</option>
-                `;
-                for (let key in blank.options) {
-                    selectHtml += `<option value="${key}">${key}) ${blank.options[key]}</option>`;
+                let elementHtml = '';
+                if (q.type === 'cloze' || q.type === 'reading' || q.type === 'listening') {
+                    // 下拉单选模式 (完形与全新内嵌下拉式阅读共用)
+                    elementHtml = `<select class="cloze-select" id="interact_${q.id}_${blank.number}" data-number="${blank.number}" data-ans="${blank.answer}"><option value="">(${blank.number})</option>`;
+                    for (let key in blank.options) {
+                        elementHtml += `<option value="${key}">${key}) ${blank.options[key]}</option>`;
+                    }
+                    elementHtml += `</select>`;
+                } else {
+                    // 单词变位键盘键入模式
+                    elementHtml = `<input type="text" class="cloze-input" placeholder="(${blank.number}) ${blank.hint || ''}" id="interact_${q.id}_${blank.number}" data-number="${blank.number}" data-ans="${blank.answer}">`;
                 }
-                selectHtml += `</select>`;
-                
-                articleText = articleText.replace(`__${blank.number}__`, selectHtml);
+                articleText = articleText.replace(`__${blank.number}__`, elementHtml);
             });
-            
             html += articleText + `</div><div class="cloze-analysis-box">`;
             q.blanks.forEach(blank => {
                 html += `
-                    <div class="cloze-item-feedback" id="cloze_feedback_${q.id}_${blank.number}">
-                        <strong>[空格 ${blank.number}]</strong> <span class="status-span"></span><br>
+                    <div class="cloze-item-feedback" id="interact_feedback_${q.id}_${blank.number}">
+                        <strong>[第 ${blank.number} 空/题]</strong> <span class="status-span"></span><br>
                         <strong>【正确答案】</strong> ${blank.answer}<br>
                         <strong>【考点解析】</strong> ${blank.analysis}
                     </div>
@@ -230,12 +333,20 @@ function loadQuestions() {
             });
             html += `</div></div>`;
             container.innerHTML += html;
-            
-        } else {
-            // 基础单选题渲染
+        } 
+        // 4. 基础罗列单选题排版 (支持听力理解多媒体单选题)
+        else {
             let html = `
-                <div class="question-item standard-block" data-id="${q.id}" data-ans="${q.answer}" data-is-cloze="false">
+                <div class="question-item standard-block" data-id="${q.id}" data-ans="${q.answer}">
                     <div class="question-title">${index + 1}. [${q.year}年] ${q.title}</div>
+                    
+                    ${q.audio ? `
+                        <div style="margin: 15px 0; background: #f1f2f6; padding: 12px; border-radius: 6px; display: flex; align-items: center; gap: 10px;">
+                            <span style="font-size: 14px; font-weight: bold; color: #2c3e50;">🎧 听力理解音频：</span>
+                            <audio controls src="${q.audio}" style="flex: 1; height: 32px;"></audio>
+                        </div>
+                    ` : ''}
+                    
                     ${q.subtitle ? `<div class="question-sub">${q.subtitle}</div>` : ''}
                     <ul class="options">
             `;
@@ -254,71 +365,51 @@ function loadQuestions() {
             container.innerHTML += html;
         }
     });
-    
     document.getElementById('submitBtn').style.display = 'block';
 }
 
 function checkAnswers() {
-    let totalItems = 0;
-    let correctCount = 0;
+    let totalItems = 0; let correctCount = 0;
 
-    const standardBlocks = document.querySelectorAll('.standard-block');
-    standardBlocks.forEach(q => {
-        totalItems++;
-        const id = q.getAttribute('data-id');
-        const correctAns = q.getAttribute('data-ans');
-        const selectedOpt = q.querySelector(`input[name="q_${id}"]:checked`);
-        const feedbackDiv = document.getElementById(`feedback_${id}`);
-        const analysisDiv = document.getElementById(`analysis_${id}`);
-        
-        analysisDiv.style.display = 'block';
-        if (!selectedOpt) {
-            feedbackDiv.innerHTML = `<span class="wrong">⚠️ 未答题！正确答案是 ${correctAns}</span>`;
-        } else if (selectedOpt.value === correctAns) {
-            correctCount++;
-            feedbackDiv.innerHTML = `<span class="correct">✓ 回答正确</span>`;
-        } else {
-            feedbackDiv.innerHTML = `<span class="wrong">× 回答错误。你的选择: ${selectedOpt.value}</span>`;
-        }
+    // 自动批改基础单选与多媒体听力题
+    document.querySelectorAll('.standard-block').forEach(q => {
+        totalItems++; const id = q.getAttribute('data-id'); const correctAns = q.getAttribute('data-ans');
+        const selectedOpt = q.querySelector(`input[name="q_${id}"]:checked`); const feedbackDiv = document.getElementById(`feedback_${id}`);
+        document.getElementById(`analysis_${id}`).style.display = 'block';
+        if (!selectedOpt) { feedbackDiv.innerHTML = `<span class="wrong">⚠️ 未答题！正确答案是 ${correctAns}</span>`; }
+        else if (selectedOpt.value === correctAns) { correctCount++; feedbackDiv.innerHTML = `<span class="correct">✓ 回答正确</span>`; }
+        else { feedbackDiv.innerHTML = `<span class="wrong">× 回答错误。你的选择: ${selectedOpt.value}</span>`; }
     });
 
-    const clozeBlocks = document.querySelectorAll('.cloze-block');
-    clozeBlocks.forEach(block => {
-        const qId = block.getAttribute('data-id');
-        const selects = block.querySelectorAll('.cloze-select');
-        
-        selects.forEach(select => {
-            totalItems++;
-            const blankNumber = select.getAttribute('data-number');
-            const correctAns = select.getAttribute('data-ans');
-            const userAns = select.value;
-            const feedbackBox = document.getElementById(`cloze_feedback_${qId}_${blankNumber}`);
-            const statusSpan = feedbackBox.querySelector('.status-span');
-            
+    // 自动批改联动交互块 (完形填空、单词变位、下拉式阅读)
+    document.querySelectorAll('.interactive-block').forEach(block => {
+        const qId = block.getAttribute('data-id'); const qType = block.getAttribute('data-type');
+        const selectors = (qType === 'cloze' || qType === 'reading' || qType === 'listening')
+            ? '.cloze-select'
+            : '.cloze-input';
+        block.querySelectorAll(selectors).forEach(element => {
+            totalItems++; const blankNumber = element.getAttribute('data-number'); const correctAns = element.getAttribute('data-ans').trim(); const userAns = element.value.trim();
+            const feedbackBox = document.getElementById(`interact_feedback_${qId}_${blankNumber}`); const statusSpan = feedbackBox.querySelector('.status-span');
             feedbackBox.style.display = 'block';
-            
-            if (userAns === '') {
-                statusSpan.innerHTML = `<span class="wrong">❌ 未选择答案！</span>`;
-                select.style.borderColor = '#ee5253';
-            } else if (userAns === correctAns) {
-                correctCount++;
-                statusSpan.innerHTML = `<span class="correct">✓ 回答正确！</span>`;
-                select.style.borderColor = '#10ac84';
-            } else {
-                statusSpan.innerHTML = `<span class="wrong">× 回答错误。你的选择: ${userAns}</span>`;
-                select.style.borderColor = '#ee5253';
-            }
+            if (userAns === '') { statusSpan.innerHTML = `<span class="wrong">❌ 未选择任何答案！</span>`; element.style.borderColor = '#ee5253'; }
+            else if (userAns.toLowerCase() === correctAns.toLowerCase()) { correctCount++; statusSpan.innerHTML = `<span class="correct">✓ 回答正确！</span>`; element.style.borderColor = '#10ac84'; }
+            else { statusSpan.innerHTML = `<span class="wrong">× 回答错误。你的选择/填写: "${userAns}"</span>`; element.style.borderColor = '#ee5253'; }
         });
     });
+
+    // 解锁主观翻译题答案面板
+    document.querySelectorAll('.translation-block').forEach(block => {
+        const id = block.getAttribute('data-id');
+        document.getElementById(`trans_feed_${id}`).style.display = 'block';
+        document.getElementById(`analysis_${id}`).style.display = 'block';
+    });
     
-    let score = totalItems > 0 ? Math.round((correctCount / totalItems) * 100) : 0;
-    document.getElementById('modalScoreText').innerText = `${score} 分`;
+    let score = totalItems > 0 ? Math.round((correctCount / totalItems) * 100) : 100;
+    document.getElementById('modalScoreText').innerText = totalItems > 0 ? `${score} 分` : "已提交自评";
     document.getElementById('scoreModal').style.display = 'flex';
 }
 
-function closeModal() {
-    document.getElementById('scoreModal').style.display = 'none';
-}
+function closeModal() { document.getElementById('scoreModal').style.display = 'none'; }
 </script>
 </body>
 </html>

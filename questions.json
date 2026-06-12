@@ -65,7 +65,7 @@
       "D": "D) colina"
     },
     "answer": "B",
-    "analysis": "考察固定词组与比喻修辞。llegar a la cima de la carrera profesional 意为“达到职业生涯的巅峰”。cima 表示“山顶、顶峰”，常用来比喻最高点；cabeza（头部/首脑）、montaña（大山）、colina（丘陵）均不符合此处的固定比喻搭配。因此选 B。"
+    "analysis": "考察固定词组 with 比喻修辞。llegar a la cima de la carrera profesional 意为“达到职业生涯的巅峰”。cima 表示“山顶、顶峰”，常用来比喻最高点；cabeza（头部/首脑）、montaña（大山）、colina（丘陵）均不符合此处的固定比喻搭配。因此选 B。"
   },
   {
     "id": 5,
@@ -73,7 +73,7 @@
     "category": "EEE-4",
     "year": "2024",
     "title": "5. Elige la opción que mejor complete la frase:",
-    "subtitle": "El mercado presents una tendencia al alza ______ del optimismo que han generado las recientes inversiones.",
+    "subtitle": "El mercado presenta una tendencia al alza ______ del optimismo que han generado las recientes inversiones.",
     "audio": "",
     "options": {
       "A": "A) a diferencia",
@@ -90,7 +90,7 @@
     "category": "EEE-4",
     "year": "2024",
     "title": "6. Elige la opción que mejor complete la frase:",
-    "subtitle": "Los bosques tropicales han disminuido en un 62% durante 20 years, ______ los animales que viven en ellos se estén ahogando.",
+    "subtitle": "Los bosques tropicales han disminuido en un 62% durante 20 años, ______ los animales que viven en ellos se estén ahogando.",
     "audio": "",
     "options": {
       "A": "A) de ahí que",
@@ -107,7 +107,7 @@
     "category": "EEE-4",
     "year": "2024",
     "title": "7. Elige la opción que mejor complete la frase:",
-    "subtitle": "La curiosidad es el ______ que conduce a una persona a la action para investigar lo que es verdad.",
+    "subtitle": "La curiosidad es el ______ que conduce a una persona a la acción para investigar lo que es verdad.",
     "audio": "",
     "options": {
       "A": "A) razón",
@@ -116,7 +116,7 @@
       "D": "D) motor"
     },
     "answer": "D",
-    "analysis": "考察名词词义与阴阳性辨析。首先观察空格前的定冠词为阳性单数 'el'。选项中的 razón（原因/理智）和 fuente（源泉/泉水）都是阴性名词（la razón / la fuente），直接排除；origen（起源）虽为阳性，但在此处语境中，比喻促使人去行动的“发动机/核心动力”，用 motor 最为地道贴切。因此选 D。"
+    "analysis": "考察名词词义与阴阳性辨析。首先观察空格前的定冠词为阳性单数 'el'。选项中的 razón 和 fuente 都是阴性名词，直接排除；origen 虽为阳性，但在此处语境中，比喻促使人去行动的“发动机/核心动力”，用 motor 最为地道贴切。因此选 D。"
   },
   {
     "id": 8,
@@ -133,7 +133,7 @@
       "D": "D) con las que"
     },
     "answer": "A",
-    "analysis": "考察关系代词 cuyo 的用法。cuyo（……的）表示所属关系，其阴阳性及单复数必须与它后面修饰的名词保持一致。由于后面紧跟的名词是 exceso（阳性单数），所以必须使用阳性单数形式 cuyo；cuyas 为阴性复数，排除。因此选 A。"
+    "analysis": "考察关系代词 cuyo 的用法。cuyo 表示所属关系，其阴阳性及单复数必须与它后面修饰的名词保持一致。由于后面紧跟的名词是 exceso（阳性单数），所以必须使用阳性单数形式 cuyo。因此选 A。"
   },
   {
     "id": 9,
@@ -150,7 +150,7 @@
       "D": "D) Con tal de que"
     },
     "answer": "A",
-    "analysis": "考察让步从句的逻辑语义。从句中的动词 trabaje 为虚拟语气（表示无论我怎么努力工作）。根据主句的逻辑 '我都无法在周一前完成项目'，可知此处为让步逻辑。Por mucho que + 虚拟语气 意为“无论多么……、不管怎么……”，符合语境；Siempre que（只要）、Tan pronto como（一……就）、Con tal de que（只要……就）在逻辑上均说不通。因此选 A。"
+    "analysis": "考察让步从句的逻辑语义。从句中的动词 trabaje 为虚拟语气（表示无论我怎么努力工作）。根据主句的逻辑，可知此处为让步逻辑。Por mucho que + 虚拟语气 意为“无论多么……、不管怎么……”，符合语境。因此选 A。"
   },
   {
     "id": 10,
@@ -167,7 +167,7 @@
       "D": "D) se duró"
     },
     "answer": "B",
-    "analysis": "考察近义动词辨析。主语是 la espera（等待），表示“时间的延长、拉长”，自复动词 se prolongó 最为合适；se amplió 侧重于空间、范围、面积或规模的扩大（如扩大办公室）；tardar（耽误/花费时间）和 durar（持续）在此处的自复用法不符合该句型。因此选 B。"
+    "analysis": "考察近义动词辨析。主语是 la espera（等待），表示“时间的延长、拉长”，自复动词 se prolongó 最为合适；se amplió 侧重于空间、范围、面积或规模的扩大。自然选择 B。"
   },
   {
     "id": "cloze_2024_01",
@@ -175,56 +175,16 @@
     "category": "EEE-4",
     "year": "2024",
     "title": "TEXTO 1. Selecciona la opción adecuada para cada uno de los espacios en blanco directamente en el texto:",
-    "article": "1) La calidad de la traducción automática ha mejorado __11__ pasos agigantados en los últimos años gracias a los avances de la inteligencia artificial. Su impacto __12__ la rapidez y eficiencia de los servicios de traducción ha puesto __13__ la mesa el debate acerca de la supervivencia de __14__ profesión. Pero ¿puede la inteligencia artificial en el momento actual superar a la traducción humana? __15__ las fortalezas de la traducción automática se encuentra su送 potencial para producir un elevado volumen de traducciones en un tiempo récord; entre sus debilidades, los errores __16__ fallos del algoritmo (算法), las pérdidas contextuales y la ausencia de emociones. La resolución de los fallos técnicos y la alimentación del sistema __17__ información contextual son solamente __18__ cuestión de tiempo, pero las emociones son el talón de Aquiles de la traducción automática y una de las herramientas más poderosas del traductor humano frente a los avances de la inteligencia artificial.",
+    "article": "1) La calidad de la traducción automática ha mejorado __11__ pasos agigantados en los últimos años gracias a los avances de la inteligencia artificial. Su impacto __12__ la rapidez y eficiencia de los servicios de traducción ha puesto __13__ la mesa el debate acerca de la supervivencia de __14__ profesión. Pero ¿puede la inteligencia artificial en el momento actual superar a la traducción humana? __15__ las fortalezas de la traducción automática se encuentra su potencial para producir un elevado volumen de traducciones en un tiempo récord; entre sus debilidades, los errores __16__ fallos del algoritmo (算法), las pérdidas contextuales y la ausencia de emociones. La resolución de los fallos técnicos y la alimentación del sistema __17__ información contextual son solamente __18__ cuestión de tiempo, pero las emociones son el talón de Aquiles de la traducción automática y una de las herramientas más poderosas del traductor humano frente a los avances de la inteligencia artificial.",
     "blanks": [
-      {
-        "number": "11",
-        "options": { "A": "a", "B": "de", "C": "entre" },
-        "answer": "A",
-        "analysis": "考察固定短语搭配。西语中表示“大步流星地”、“突飞猛进地”固定副词短语为 «a pasos agigantados»，介词固定使用 a。故选 A。"
-      },
-      {
-        "number": "12",
-        "options": { "A": "en", "B": "hacia", "C": "para" },
-        "answer": "A",
-        "analysis": "考察介词搭配。名词 impacto（影响）后面习惯上与介词 en 搭配，表示“对……带来的影响/冲击” (impacto en algo)。故选 A。"
-      },
-      {
-        "number": "13",
-        "options": { "A": "a", "B": "ante", "C": "sobre" },
-        "answer": "C",
-        "analysis": "考察固定动词短语。表示“把……摆上台面/提起讨论”的西语经典习语为 «poner sobre la mesa algo»。故选 C。"
-      },
-      {
-        "number": "14",
-        "options": { "A": "/ (无冠词)", "B": "la", "C": "una" },
-        "answer": "B",
-        "analysis": "考察冠词用法。此处的“职业”特指前文一直在谈论的“翻译职业”（la profesión de traducción），属于特定概念，故使用定冠词 la。故选 B。"
-      },
-      {
-        "number": "15",
-        "options": { "A": "Con", "B": "En", "C": "Entre" },
-        "answer": "C",
-        "analysis": "考察空间/范围介词。根据后半句的复数名词 las fortalezas（诸多优势），可以确定这里表达“在这些优势当中，包括……”，用 Entre 最符合逻辑。故选 C。"
-      },
-      {
-        "number": "16",
-        "options": { "A": "contra", "B": "en", "C": "por" },
-        "answer": "C",
-        "analysis": "考察介词逻辑。这里的“算法错误”指的是“由算法所导致的错误”，用介词 por 引导原因（los errores causados por los fallos del algoritmo）。故选 C。"
-      },
-      {
-        "number": "17",
-        "options": { "A": "sin", "B": "con", "C": "para" },
-        "answer": "B",
-        "analysis": "考察动词/名词的介词搭配。名词 alimentación（喂养、供给）源自于动词 alimentar。西语中“用某物给某物提供补给”的搭配为 alimentar algo con algo。故选 B。"
-      },
-      {
-        "number": "18",
-        "options": { "A": "la", "B": "un", "C": "una" },
-        "answer": "C",
-        "analysis": "考察固定搭配。表示“只是时间问题”在西语中的固定习惯表达为 «ser una cuestión de tiempo»。由于 cuestión 是阴性单数名词，故使用不定冠词 una。故选 C。"
-      }
+      { "number": "11", "options": { "A": "a", "B": "de", "C": "entre" }, "answer": "A", "analysis": "西语中表示“突飞猛进地”固定副词短语为 «a pasos agigantados»，介词固定使用 a。故选 A。" },
+      { "number": "12", "options": { "A": "en", "B": "hacia", "C": "para" }, "answer": "A", "analysis": "名词 impacto 后面习惯上与介词 en 搭配，表示“对……带来的影响/冲击”。故选 A。" },
+      { "number": "13", "options": { "A": "a", "B": "ante", "C": "sobre" }, "answer": "C", "analysis": "表示“把……摆上台面/提起讨论”的西语经典习语为 «poner sobre la mesa algo»。故选 C。" },
+      { "number": "14", "options": { "A": "/ (无冠词)", "B": "la", "C": "una" }, "answer": "B", "analysis": "此处的“职业”特指前文一直在谈论的“翻译职业”，属于特定概念，故使用定冠词 la。故选 B。" },
+      { "number": "15", "options": { "A": "Con", "B": "En", "C": "Entre" }, "answer": "C", "analysis": "根据后半句的复数名词 las fortalezas（诸多优势），可以确定这里表达“在这些优势当中，包括……”。故选 C。" },
+      { "number": "16", "options": { "A": "contra", "B": "en", "C": "por" }, "answer": "C", "analysis": "这里的“算法错误”指的是“由算法所导致的错误”，用介词 por 引导因果关系。故选 C。" },
+      { "number": "17", "options": { "A": "sin", "B": "con", "C": "para" }, "answer": "B", "analysis": "名词 alimentación 源自于动词 alimentar。固定搭配为 alimentar algo con algo。故选 B。" },
+      { "number": "18", "options": { "A": "la", "B": "un", "C": "una" }, "answer": "C", "analysis": "表示“只是时间问题”在西语中的固定习惯表达为 «ser una cuestión de tiempo»。由于 cuestión 是阴性单数名词，故使用阴性 una。故选 C。" }
     ]
   },
   {
@@ -233,56 +193,166 @@
     "category": "EEE-4",
     "year": "2024",
     "title": "TEXTO 2. Selecciona la opción adecuada para cada uno de los espacios en blanco directamente en el texto:",
-    "article": "2) El realismo mágico es un tipo de narrativa __19__ la cual lo extraño y lo peculiar se presenta como algo cotidiano. O mejor dicho, es __20__ narración basada en la observation de la realidad, donde tienen cabida singularidades, peculiaridades y extrañezas dentro de __21__ normalidad.<br><br>Esa realidad es posible en un contexto: Latinoamérica, donde se comunican, enfrentan y alimentan mutuamente el pensamiento simbólico y el pensamiento técnico modernizador, fruto de una historia vertiginosa signada __22__ la yuxtaposición cultural, el mestizaje y la patente heterogeneidad.<br><br>Uslar Pietri insiste __23__ separar conceptualmente el realismo mágico latinoamericano __24__ otras estéticas aparentemente similares. Incluso, se aparta de los que ven un antecedente __25__ obras como Las mil y una noches. Para el escritor venezolano, el realismo mágico no es una sustitución de la realidad __26__ un mundo alterno, como en el ejemplo citado.",
+    "article": "2) El realismo mágico es un tipo de narrativa __19__ la cual lo extraño y lo peculiar se presenta como algo cotidiano. O mejor dicho, es __20__ narración basada en la observación de la realidad, donde tienen cabida singularidades, peculiarities y extrañezas dentro de __21__ normalidad.<br><br>Esa realidad es posible en un contexto: Latinoamérica, donde se comunican, enfrentan y alimentan mutuamente el pensamiento simbólico y el pensamiento técnico modernizador, fruto de una historia vertiginosa signada __22__ la yuxtaposición cultural, el mestizaje y la patente heterogeneidad.<br><br>Uslar Pietri insiste __23__ separar conceptualmente el realismo mágico latinoamericano __24__ otras estéticas aparentemente similares. Incluso, se aparta de los que ven un antecedente __25__ obras como Las mil y una noches. Para el escritor venezolano, el realismo mágico no es una sustitución de la realidad __26__ un mundo alterno, como en el ejemplo citado.",
     "blanks": [
-      {
-        "number": "19",
-        "options": { "A": "a", "B": "en", "C": "sobre" },
-        "answer": "B",
-        "analysis": "考察关系代词前的介词搭配。关系代词 la cual 指代前面的 narrativa，表达在叙事类型“之中”怪异与独特被表现为日常，因此使用介词 en。故选 B。"
-      },
-      {
-        "number": "20",
-        "options": { "A": "una", "B": "/", "C": "la" },
-        "answer": "A",
-        "analysis": "考察冠词用法。此处是对名词进行定义的一般性修饰，意为“或者确切地说，它是一种基于对现实观察的叙事”，第一次提及新概念使用阴性不定冠词 una。故选 A。"
-      },
-      {
-        "number": "21",
-        "options": { "A": "/", "B": "la", "C": "una" },
-        "answer": "B",
-        "analysis": "考察固定介词短语。西语中“在……之内”固定复合介词为 «dentro de»。后接抽象名词 normalidad（正常状态）时，习惯上必须带上定冠词 la，即 dentro de la normalidad。故选 B。"
-      },
-      {
-        "number": "22",
-        "options": { "A": "ante", "B": "hacia", "C": "por" },
-        "answer": "C",
-        "analysis": "考察分词的介词搭配。过去分词 signado/a 意为“被打上烙印的”，通常由介词 por 来引导原因（signada por la yuxtaposición = 被文化并置赋予特征）。故选 C。"
-      },
-      {
-        "number": "23",
-        "options": { "A": "para", "B": "por", "C": "en" },
-        "answer": "C",
-        "analysis": "考察动词固定后接介词。西语动词 insistir（坚持、强调）后接原形动词的固定搭配为 «insistir en hacer algo»。故选 C。"
-      },
-      {
-        "number": "24",
-        "options": { "A": "de", "B": "entre", "C": "por" },
-        "answer": "A",
-        "analysis": "考察动词介词搭配。动词 separar（把……分开/区别开）的经典搭配为 «separar algo de algo»（将某物与另一物分开）。故选 A。"
-      },
-      {
-        "number": "25",
-        "options": { "A": "/", "B": "en", "C": "para" },
-        "answer": "B",
-        "analysis": "考察介词逻辑语义。这里句子表达“在诸如《一千零一夜》这样的作品【中】看到前车之鉴/先例”，用介词 en 表示空间范围。故选 B。"
-      },
-      {
-        "number": "26",
-        "options": { "A": "por", "B": "con", "C": "de" },
-        "answer": "A",
-        "analysis": "考察名词与介词搭配。名词 sustitución（替代）习惯上用介词 por 来引出被替换掉的目标（sustitución de A por B = 用 B 替代 A）。故选 Por。"
-      }
+      { "number": "19", "options": { "A": "a", "B": "en", "C": "sobre" }, "answer": "B", "analysis": "关系代词 la cual 指代 narrativa，表达在该叙事类型“之中”怪异与独特被表现为日常，因此使用介词 en。故选 B。" },
+      { "number": "20", "options": { "A": "una", "B": "/", "C": "la" }, "answer": "A", "analysis": "第一次提及并一般性定义新概念，意为“它是一种基于对现实观察的叙事”，使用阴性不定冠词 una。故选 A。" },
+      { "number": "21", "options": { "A": "/", "B": "la", "C": "una" }, "answer": "B", "analysis": "西语中“在……之内”固定复合介词为 «dentro de»。后接抽象名词 normalidad 时，习惯上必须带上定冠词 la。故选 B。" },
+      { "number": "22", "options": { "A": "ante", "B": "hacia", "C": "por" }, "answer": "C", "analysis": "过去分词 signado/a 意为“被打上烙印的”，通常由介词 por 来引导其原因施事者。故选 C。" },
+      { "number": "23", "options": { "A": "para", "B": "por", "C": "en" }, "answer": "C", "analysis": "西语动词 insistir（坚持、强调）后接原形动词的固定搭配为 «insistir en hacer algo»。故选 C。" },
+      { "number": "24", "options": { "A": "de", "B": "entre", "C": "por" }, "answer": "A", "analysis": "动词 separar（把……分开/区别开）的经典搭配为 «separar algo de algo»。故选 A。" },
+      { "number": "25", "options": { "A": "/", "B": "en", "C": "para" }, "answer": "B", "analysis": "表示“在诸如《一千零一夜》这样的作品【中】看到前车之鉴”，用介词 en 表示环境范围。故选 B Bif." },
+      { "number": "26", "options": { "A": "por", "B": "con", "C": "de" }, "answer": "A", "analysis": "名词 sustitución（替代）习惯上用介词 por 来引出被替换掉的目标（sustitución de A por B）。故选 Por。" }
+    ]
+  },
+  {
+    "id": "form_filling_2024_01",
+    "type": "form-filling",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "TEXTO 3. Lee el texto y rellena los espacios en blanco con la forma correcta de los verbos entre paréntesis:",
+    "article": "1) La tomatina de Buñol es una de las fiestas más conocidas y divertidas de España. Esta fiesta empezó en 1944, cuando los vecinos del pueblo, __27__ con los funcionarios, les lanzaron tomates durante las fiestas locales. Se lo pasaron tan bien que decidieron repetirlo cada año. Y con el tiempo se ha convertido en una verdadera batalla campal en la que participan miles de personas y las armas __28__ siendo los tomates. Durante los años de la dictadura del general Franco, el gobierno prohibió esta fiesta porque no __29__ religiosa. Pero a la muerte del dictador, los vecinos empezaron a celebrarla de nuevo.<br><br>Aunque la fiesta empezó en contra del Ayuntamiento, hoy en día es este que la paga. El Ayuntamiento compra unos cincuenta mil kilos de tomates con la finalidad de que __30__ los vecinos y los visitantes. Los participantes pueden relajarse durante una hora __31__ tomates.",
+    "blanks": [
+      { "number": "27", "hint": "enfadarse", "answer": "enfadados", "analysis": "修饰复数阳性名词 'los vecinos'，表示他们当时处于“愤怒”的状态，使用过去分词阳性复数形式 enfadados。" },
+      { "number": "28", "hint": "seguir", "answer": "siguen", "analysis": "主语为复数名词 'las armas'，且整段话在陈述该节日的客观现状，故使用一般现在时第三人称复数变位 siguen。" },
+      { "number": "29", "hint": "ser", "answer": "era", "analysis": "描述过去某种持续的、背景式的历史状态（即这个节日当时不是宗教性质的），动词 ser 使用过去未完成时 era。" },
+      { "number": "30", "hint": "divertirse", "answer": "se diviertan", "analysis": "由复合连词 'con la finalidad de que' 引导的目的从句中，动词必须强制使用虚拟语气，复数主语对应 se diviertan。" },
+      { "number": "31", "hint": "arrojarse", "answer": "arrojándose", "analysis": "考察副动词表示方式伴随。代词式动词变副动词反身代词后置连写，根据重音规则变位为 arrojándose。" }
+    ]
+  },
+  {
+    "id": "form_filling_2024_02",
+    "type": "form-filling",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "TEXTO 4. Lee el texto y rellena los espacios en blanco con la forma correcta de los verbos entre paréntesis:",
+    "article": "2) La búsqueda de Harriet Vanger resultó infructuosa, aunque no se interrumpió hasta mucho después de que __32__ , a eso de las diez. Por la noche la temperatura descendió a cero grados.<br><br>En compañía de Isabella Vanger, el inspector inspeccionó el cuarto de Harriet __33__ averiguar si faltaba alguna cosa: ropa, una bolsa o algo parecido, que pudiera indicar que Harriet __34__ de casa. Isabella Vanger no dio demasiadas muestras de querer colaborar y tampoco parecía tener mucha idea de lo que su hija guardaba en el armario. «A menudo __35__ con vaqueros, pero a mí todos me parecen iguales.» El bolso de Harriet se encontraba encima de la mesa, con su carné de identidad, una cartera con nueve coronas y cincuenta céntimos, un peine, un pequeño espejo y un pañuelo en su interior. Tras la inspección, la habitación de Harriet __36__ precintada (贴封条)。",
+    "blanks": [
+      { "number": "32", "hint": "anochecer", "answer": "anocheciera", "analysis": "'después de que' 引导时间从句表示过去未发生或主句之后的事，使用过去未完成虚拟语气变位 anocheciera。" },
+      { "number": "33", "hint": "intentar", "answer": "intentando", "analysis": "考察副动词表示伴随动作。探长搜查房间，同时“试图去查明某事”，用副动词变位 intentando。" },
+      { "number": "34", "hint": "marcharse", "answer": "se había marchado", "analysis": "表示在被“发现/表明（pudiera indicar）”之前就已经彻底完成了的动作，即“过去的过去”，使用过去完成时 se había marchado。" },
+      { "number": "35", "hint": "vestirse", "answer": "se viste", "analysis": "带有频度副词 'A menudo'，陈述女儿长期的穿衣生活习惯，属于客观现状，使用一般现在时第三人称单数 se viste。" },
+      { "number": "36", "hint": "quedar", "answer": "quedó", "analysis": "'quedar + 过去分词' 表示动作完结后留下的最终状态。搜查完后房间“最终被封”，过去一次性完成动作，用简单过去时 quedó。" }
+    ]
+  },
+  {
+    "id": "translation_2024_01",
+    "type": "translation",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "PRUEBA 3. TRADUCCIÓN I. Traduzca el siguiente texto al chino (西译汉):",
+    "subtitle": "Entre los animales no existe el arte. Estos pueden hacer obras maravillosas como los nidos de los pájaros, e incluso pueden utilizar herramientas como ocurre con los chimpancés (黑猩猩). Sin embargo, son acciones motivadas por el instinto. El artista, por el contrario, trata de expresar un sentimiento, habitualmente para comunicarlo a otras personas. Así, el arte procede de la actividad racional del hombre. Cuando el artista copia o imita un elemento de la vida real, lo muestra desde un punto de vista propio.",
+    "audio": "",
+    "options": {},
+    "answer": "见下方参考译文",
+    "analysis": "<strong>【参考译文】</strong><br>在动物之间并不存在艺术。它们可以筑造奇妙的产物，比如鸟巢，甚至可以像黑猩猩那样使用工具。然而，这些都是由本能驱动的行为。相反，艺术家试图表达一种情感，通常是为了将其传达给他人。因此，艺术源于人类的理性活动。当艺术家复制或模仿现实生活中的某个元素时，他会从自己独特的视角将其展现出来。<br><br><strong>【核心词汇与得分点解析】</strong><br>1. <i>obras maravillosas</i>: 结合自然属性译为“奇妙的产物/杰作”。<br>2. <i>por el contrario</i>: 译为“相反/与此相反”。<br>3. <i>actividad racional</i>: 核心要点，意为“理性活动”，译为“合理的活动”扣分。<br>4. <i>desde un punto de vista propio</i>: 译为“从其自身的视角/独特的视角”。"
+  },
+  {
+    "id": "translation_2024_02",
+    "type": "translation",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "PRUEBA 3. TRADUCCIÓN II. Traduzca el siguiente texto al español (汉译西):",
+    "subtitle": "中国新年即春节，历史悠久，有丰富的文化内涵。它标志着冬天的结束和春天的来临，是中国四个最重要的传统节日之一。节日期间，人们阖家团聚，走亲访友，互相表达美好祝愿。",
+    "audio": "",
+    "options": {},
+    "answer": "见下方参考范文",
+    "analysis": "<strong>【参考范文】</strong><br>El Año Nuevo Chino, es decir, la Fiesta de la Primavera, tiene una larga historia y una rica connotación cultural. Marca el fin del invierno y la llegada de la primavera, y es uno de los cuatro festivals tradicionales más importantes de China. Durante la fiesta, la gente se reúne con sus familias, visita a familiares y amigos, y se expresan mutuamente sus mejores deseos.<br><br><strong>【高分变体扩展】</strong><br>1. <i>历史悠久</i>: tiene una larga historia / cuenta con una historia milenaria。<br>2. <i>有丰富的文化内涵</i>: poseer un rico contenido cultural / gozar de una rica connotación cultural。<br>3. <i>走亲访友</i>: visitar a parientes y amigos / hacer visitas a familiares y amigos.<br>4. <i>阖家团聚</i>: la reunión familiar / reunirse en familia."
+  },
+  {
+    "id": "listening_2024_parte_1",
+    "type": "listening",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "PRUEBA 1. COMPRENSIÓN AUDITIVA. PARTE I. DICTADO. Escuche la audición cuidadosamente y escriba el texto completo en el recuadro inferior:",
+    "subtitle": "⚠️ REQUISITO OFICIAL: 考生有一分钟检查时间。注意：年份数字应当用阿拉伯数字书写（如 1907），其他数字请用西班牙语书写（如 dos）。（共计 8 分）",
+    "audio": "./listening_2024.mp3",
+    "options": {},
+    "answer": "见下方官方标准文本与数字书写红线",
+    "analysis": "<strong>【官方听写标准文本与数字书写规范】</strong><br><br>Frida Kahlo, además de ser <b>una</b> (其他数字用西语单词) de las pintoras más famosas de la historia, es todo un icono de la cultura popular.<br><br>Nació en la Ciudad de México en <b>1907</b> (年份用阿拉伯数字), aunque ella solía decir que lo había hecho en <b>1910</b> (年份用阿拉伯数字), como una forma de declararse hija del Nuevo México.<br><br>Las pinturas de Frida se caracterizan por un estilo propio, inspirado en el folclore mexicano y sus vivencias.<br><br>Sus obras más conocidas son los autorretratos, que nos transmiten sus pasiones y sufrimientos.<br><br><strong>⚠️【官方阅卷扣分防错警示】</strong><br>1. <b>数字书写红线（核心）</b>：文中年份 <b>1907</b> 和 <b>1910</b> 必须写成阿拉伯数字，若写成西语单词扣分；表示数量的 <b>una</b> 必须写成西语单词，若写成阿拉伯数字 1 扣分！<br>2. 专有名词大写：<i>Frida Kahlo</i>, <i>Ciudad de México</i>, <i>Nuevo México</i> 未大写每处扣 0.5 分。<br>3. 重音符号遗漏：<i>además</i>, <i>Nació</i>, <i>México</i>, <i>solía</i>, <i>había</i> 遗漏重音每处扣 0.25 分。"
+  },
+  {
+    "id": "listening_2024_parte_2",
+    "type": "reading",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "PRUEBA 1. COMPRENSIÓN AUDITIVA. PARTE II. Seleccione la opción adecuada en el menú desplegable al final de cada enunciado (1-10):",
+    "article": "<strong>Vocabulario:</strong><br>• CO2 (dióxido de carbono) m. 二氧化碳<br>• cancelación f. 取消<br>• enchufe m. 电源插座<br>• adicional adj. 额外的<br><br><div class='reading-select-item'><strong>1. Uno aprecia paisajes limitados viajando en ______.</strong><br>__listening_q1__</div><div class='reading-select-item'><strong>2. En cuanto a la ventaja de viajar en tren, ¿cuál de las siguientes afirmaciones es correcta?</strong><br>__listening_q2__</div><div class='reading-select-item'><strong>3. ¿Cuál de las afirmaciones es verdadera según la grabación?</strong><br>__listening_q3__</div><div class='reading-select-item'><strong>4. ¿Cuál es la ventaja de viajar en tren para personas con trabajo remoto?</strong><br>__listening_q4__</div><div class='reading-select-item'><strong>5. En cuanto al equipaje, ¿cuál de las afirmaciones es verdadera?</strong><br>__listening_q5__</div><div class='reading-select-item'><strong>6. Al viajar en tren, lo más importante es tener en cuidado ______.</strong><br>__listening_q6__</div><div class='reading-select-item'><strong>7. Si uno quiere comprar los billetes más económicos, necesita hacerlo ______.</strong><br>__listening_q7__</div><div class='reading-select-item'><strong>8. La temporada alta de turismo de Europa cae ______.</strong><br>__legend_q8__</div><div class='reading-select-item'><strong>9. Para el viajero que piensa viajar entre varios destinos, le resulta más conveniente ______.</strong><br>__listening_q9__</div><div class='reading-select-item'><strong>10. ¿Cuál es el propósito del discurso de la grabación?</strong><br>__listening_q10__</div>",
+    "audio": "",
+    "blanks": [
+      { "number": "listening_q1", "options": { "A": "avión", "B": "autobús", "C": "tren" }, "answer": "B", "analysis": "【第1题】坐大客车（autobús）时看到的风景受限（vistas son limitadas）。故选 B。" },
+      { "number": "listening_q2", "options": { "A": "El tren emite más dióxido de carbono.", "B": "Viajar en tren reduce los gastos en el transporte.", "C": "Viajar en tren mejora el problema del tráfico." }, "answer": "C", "analysis": "【第2题】选择火车能减少公路上汽车的数量，从而缓解交通拥堵问题（disminuye el atasco del tráfico）。故选 C。" },
+      { "number": "listening_q3", "options": { "A": "Se ofrecen mejores servicios en el avión.", "B": "El viaje en tren puede ahorrar traslados adicionales.", "C": "Las estaciones ferroviarias tienen más comodidades." }, "answer": "B", "analysis": "【第3题】火车站通常位于市中心，直达目的地核心，免去了往返机场的额外换乘（sin tener que preocuparte sobre traslados adicionales）。故选 B。" },
+      { "number": "listening_q4", "options": { "A": "El tren ofrece conexión a Internet.", "B": "El tren sale con mayor puntualidad.", "C": "El tren cuenta con mesas y comidas." }, "answer": "A", "analysis": "【第4题】针对远程办公者，欧洲火车配备了 Wi-Fi，提供网络连接是其核心优势。故选 A。" },
+      { "number": "listening_q5", "options": { "A": "El viaje es más barato si uno lleva menos equipaje.", "B": "Uno no necesita cuidar del equipaje viajando en tren.", "C": "No conviene llevar una maleta muy pesada al viajar en tren." }, "answer": "C", "analysis": "【第5题】携带过重的行李箱在任何时候都不是个好主意（siempre es una mala idea）。故选 C。" },
+      { "number": "listening_q6", "options": { "A": "ropa y calzado", "B": "libros y músicas", "C": "pasaporte y billete" }, "answer": "C", "analysis": "【第6题】录音明确强调，最重要的事情是把护照和车票（pasaporte y billete）放在安全的地方。故选 C。" },
+      { "number": "listening_q7", "options": { "A": "con las agencias de turismo", "B": "con tres meses de anticipación", "C": "con las compañías ferroviarias" }, "answer": "B", "analysis": "【第7题】为了获得最经济实惠的价格，建议提前三个月预订。故选 B。" },
+      { "number": "legend_q8", "options": { "A": "entre junio y septiembre", "B": "entre julio y septiembre", "C": "en un plazo de tres meses" }, "answer": "A", "analysis": "【第8题】录音指出欧洲的旅游旺季（temporada alta）落在 6 月至 9 月之间（entre junio y septiembre）。故选 A。" },
+      { "number": "listening_q9", "options": { "A": "comprar un billete de viajes ilimitados", "B": "comprar billetes individuales", "C": "comprar billetes adicionales" }, "answer": "A", "analysis": "【第9题】对于计划在多个目的地之间穿梭的旅客，购买不限次数的通票（un billete de viajes ilimitados）最为划算方便。故选 A。" },
+      { "number": "listening_q10", "options": { "A": "Enseñar cómo preparar un viaje en tren.", "B": "Promover el viaje en tren por Europa.", "C": "Dar consejos sobre la manera de viajar en Europa." }, "answer": "B", "analysis": "【第10题】全篇核心意图是推广欧洲火车旅行。故选 B。" }
+    ]
+  },
+  {
+    "id": "listening_2024_parte_3",
+    "type": "reading",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "PRUEBA 1. COMPRENSIÓN AUDITIVA. PARTE III. Seleccione la opción adecuada en el menú desplegable al final de cada enunciado (11-20):",
+    "article": "<strong>Vocabulario:</strong><br>• compulsivo, va adj. 强制性的<br>• privacidad f. 隐私权<br>• historial m. 历史记录<br>• bloquear tr. 封锁；拦截<br><br><div class='reading-select-item'><strong>11. Los padres suelen ejercer el control sobre ______.</strong><br>__listening_q11__</div><div class='reading-select-item'><strong>12. ¿Cuál es el peligro que pueden descuidar los padres?</strong><br>__listening_q12__</div><div class='reading-select-item'><strong>13. ¿Cuántos son los usuarios de Internet menores de diez años?</strong><br>__listening_q13__</div><div class='reading-select-item'><strong>14. Según la grabación, ¿cuál de las siguientes afirmaciones es correcta?</strong><br>__listening_q14__</div><div class='reading-select-item'><strong>15. ¿Qué puede ocurrir cuando los niños navegan por Internet?</strong><br>__listening_q15__</div><div class='reading-select-item'><strong>16. ¿Qué pueden hacer los padres para reducir los riesgos de Internet?</strong><br>__listening_q16__</div><div class='reading-select-item'><strong>17. Los padres que no manejan bien las nuevas tecnologías pueden ______.</strong><br>__listening_q17__</div><div class='reading-select-item'><strong>18. Cuando los hijos piden privacidad, los padres ______.</strong><br>__listening_q18__</div><div class='reading-select-item'><strong>19. ¿Cuál de las siguientes funciones NO corresponde a los programas diseñados para ayudar a los padres?</strong><br>__listening_q19__</div><div class='reading-select-item'><strong>20. ¿Cuál de las siguientes afirmaciones corresponde al contenido de la grabación?</strong><br>__listening_q20__</div>",
+    "audio": "",
+    "blanks": [
+      { "number": "listening_q11", "options": { "A": "los contactos de sus hijos con otros niños", "B": "el acceso de los niños a videojuegos", "C": "los comportamientos de los niños en el ciberespacio" }, "answer": "B", "analysis": "【第11题】家长们平日会习惯性控制孩子们看什么电视、玩什么电子游戏（qué videojuegos tienen）。故选 B。" },
+      { "number": "listening_q12", "options": { "A": "El trato con gente desconocida.", "B": "El contenido de la televisión.", "C": "El uso del ordenador." }, "answer": "C", "analysis": "【第12题】当孩子们靠近电脑（se acercan al ordenador）时，家长常忽略了其背后的危险。故选 C。" },
+      { "number": "listening_q13", "options": { "A": "10.000.000", "B": "18.000.000", "C": "160.000.000" }, "answer": "A", "analysis": "【第13题】录音明确指出，网民中，10岁以下的儿童已经超过了1000万（más de 10 millones）。故选 A。" },
+      { "number": "listening_q14", "options": { "A": "Los niños reciben de manera activa la información de la televisión.", "B": "Los niños no se comunican con los demás al jugar a un videojuego.", "C": "El ciberespacio puede provocarles enorme curiosidad a los niños." }, "answer": "C", "analysis": "【第14题】网络体验会激发孩子们一种近乎强迫性的巨大好奇心（una curiosidad casi compulsiva）。故选 C。" },
+      { "number": "listening_q15", "options": { "A": "Sus padres van de un lado a otro mirándolos con curiosidad.", "B": "Pueden perder el interés por la televisión y los videojuegos.", "C": "Pueden acceder a contenidos no aptos para los menores." }, "answer": "C", "analysis": "【第15题】风险即孩子们可能会在冲浪时接触到不适合未成年人的内容（contenidos no aptos para los menores）。故选 C。" },
+      { "number": "listening_q16", "options": { "A": "Interesarse por lo que hacen los niños en Internet.", "B": "Mantener apartados del ordenador a los niños.", "C": "Pasar más tiempo con los niños al aire libre." }, "answer": "A", "analysis": "【第16题】最好的方法是家长主动去关心、了解孩子在网上面做些什么（interesarnos por lo que hacen）。故选 A。" },
+      { "number": "listening_q17", "options": { "A": "acudir a otros usuarios para pedirles ayuda", "B": "hablar con los hijos para que miren la televisión", "C": "acompañar a los hijos mientras navegan por Internet" }, "answer": "A", "analysis": "【第17题】不精通技术的父母可以向其他有经验的电脑用户寻求建议与指导（buscar el consejo de otros usuarios）。故选 A。" },
+      { "number": "listening_q18", "options": { "A": "no deben permitírselo", "B": "pueden aplicarles control técnico", "C": "deben bloquear el menú Favoritos" }, "answer": "B", "analysis": "【第18题】当孩子索要隐私空间时，父母可以在技术上做出准备，限制特定网页访问或检查历史记录。故选 B。" },
+      { "number": "listening_q19", "options": { "A": "Bloquear el acceso a los sitios para adultos.", "B": "Crear el historial de las páginas visitadas.", "C": "Cortar la conexión a Internet when es necesario." }, "answer": "B", "analysis": "【第19题】软件具有“拦截成人网站”和“定时切断网络”的功能；而“生成访问历史”是浏览器自带的，不属于特定描述。故选 B。" },
+      { "number": "listening_q20", "options": { "A": "Los padres deben ser ejemplos de los niños al navegar por Internet.", "B": "Los niños deben ayudar a los padres a manejar el ordenador.", "C": "Es posible guiar a los niños en el uso saludable de Internet." }, "answer": "C", "analysis": "【第20题】通过父母网络相伴、共同讨论、以及配合技术软件的合理管控，引导孩子健康地使用互联网（uso saludable de Internet）完全可行。故选 C。" }
+    ]
+  },
+    {
+    "id": "reading_2024_01",
+    "type": "reading",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "PRUEBA 2. COMPRENSIÓN DE LECTURA. TEXTO I. Lea el texto y responda a las preguntas 37-47. Seleccione las opciones directamente en el menú desplegable al final de cada enunciado:",
+    "article": "El solitario mexicano ama las fiestas y las reuniones públicas. Todo es ocasión para reunirse (42). Cualquier pretexto es bueno para interrumpir la marcha del tiempo y celebrar con festejos y ceremonias hombres y acontecimientos. Somos un pueblo ritual. Y esto beneficia a nuestra imaginación tanto como a nuestra sensibilidad, siempre afinadas y despiertas. El arte de la Fiesta, envilecido (失去重要性) en casi todas partes, se conserva (37) intacto entre nosotros. En pocos lugares del mundo se puede vivir un espectáculo parecido al de las grandes fiestas religiosas de México, con sus colores violentos, agrios y puros, sus danzas, ceremonias, fuegos de artificio, trajes insólitos y la inagotable cascada de sorpresas de los frutos, dulces y objetos que se venden esos días en plazas y mercados.<br><br>Nuestro calendario está poblado de fiestas (43). Ciertos días, lo mismo en los lugarejos más apartados que en las grandes ciudades, el país entero reza, grita, come, se emborracha y mata en honor de la Virgen de Guadalupe o del General Zaragoza. Cada año, el 15 de septiembre a las once de la noche, en todas las plazas de México celebramos la Fiesta del Grito; y una multitud efectivamente grita por espacio de una hora, quizá para callar mejor el resto del año. Durante los días que preceden y suceden al 12 de diciembre, el tiempo suspende su carrera (44), hace un alto y en lugar de empujarnos hacia un mañana siempre inalcanzable y mentiroso, nos ofrece (38) un presente redondo y perfecto, de danza y juerga, de comunión y comilona con lo más antiguo y secreto de México. El tiempo deja de ser sucesión y vuelve a ser lo que fue, y es, originariamente: un presente en donde pasado y futuro al fin se reconcilian (和解).<br><br>Pero no bastan (39) las fiestas que ofrecen a todo el país la Iglesia y la República. La vida de cada ciudad y de cada pueblo está regida por un santo, al que se festeja con devoción y regularidad. Los barrios y los gremios (行会) tienen también sus fiestas anuales, sus ceremonias y sus ferias. Y, en fin, cada uno de nosotros –ateos, católicos o indiferentes– poseemos nuestro santo, al que cada año honramos. Son incalculables las fiestas que celebramos y los recursos y tiempo que gastamos en festejar. Recuerdo que hace años pregunté al Presidente municipal de un poblado vecino a Mitla: “¿A cuánto ascienden los ingresos del Municipio por contribuciones?” “A unos tres mil pesos anuales. Somos muy pobres. Por eso el señor Gobernador y la Federación nos ayudan cada año a completar nuestros gastos.” “¿Y en qué utilizan esos tres mil pesos?” “Pues casi todo en fiestas, señor. Chico como lo (40) ve, el pueblo tiene dos santos patronos.”<br><br>Esa respuesta no es asombrosa. Nuestra pobreza puede medirse por el número y suntuosidad (豪华) de las fiestas populares. Los países ricos tienen pocas: no hay tiempo, ni humor (46). Y no son (41) necesarias; las gentes tienen otras cosas que hacer y cuando se entretienen lo hacen en grupos pequeños. Las masas modernas son aglomeraciones de solitarios. En las grandes ocasiones, en París o en Nueva York, cuando el público se congrega en plazas o estadios, es notable la ausencia del pueblo: se ven parejas y grupos, nunca una comunidad viva en donde la persona humana se disuelve y rescata simultáneamente. Pero un pobre mexicano, ¿cómo podría vivir sin esas dos o tres fiestas anuales que lo compensan de su estrechez y de su miseria? (47) Las fiestas son nuestro único lujo; ellas sustituyen, acaso con ventaja, al teatro y a las vacaciones, al week end y al cocktail party de los sajones, a las recepciones de la burguesía y al café de los mediterráneos.<br><br><div class='reading-select-item'><strong>37. […] se conserva intacto entre nosotros.</strong><br>__37__</div><div class='reading-select-item'><strong>38. […] nos ofrece un presente redondo y perfecto […]</strong><br>__38__</div><div class='reading-select-item'><strong>39. Pero no bastan las fiestas que ofrecen a todo el país la Iglesia y la República.</strong><br>__39__</div><div class='reading-select-item'><strong>40. Chico como lo ve […]</strong><br>__40__</div><div class='reading-select-item'><strong>41. Y no son necesarias.</strong><br>__41__</div><div class='reading-select-item'><strong>42. ¿Cómo se interpreta la oración “Todo es ocasión para reunirse”?</strong><br>__42__</div><div class='reading-select-item'><strong>43. ¿Cómo se interpreta la oración “Nuestro calendario está poblado de fiestas”?</strong><br>__43__</div><div class='reading-select-item'><strong>44. ¿Qué quiere decir la frase “el tiempo suspende su carrera”?</strong><br>__44__</div><div class='reading-select-item'><strong>45. ¿Cuál de las siguientes afirmaciones es correcta?</strong><br>__45__</div><div class='reading-select-item'><strong>46. En el último párrafo del texto, la frase “no hay tiempo, ni humor” significa que en los países ricos ______.</strong><br>__46__</div><div class='reading-select-item'><strong>47. ¿Cómo se entiende la frase “un pobre mexicano, ¿cómo podría vivir sin esas dos o tres fiestas anuales que lo compensan de su estrechez y de su miseria?”?</strong><br>__47__</div>",
+    "blanks": [
+      { "number": "37", "options": { "A": "esto", "B": "la Fiesta", "C": "el arte de la Fiesta", "D": "intacto" }, "answer": "C", "analysis": "La forma verbal 'se conserva' tiene como sujeto explícito 'El arte de la Fiesta'. Por tanto, modifica a este sintagma nominal." },
+      { "number": "38", "options": { "A": "el tiempo", "B": "la carrera", "C": "un mañana", "D": "un presente" }, "answer": "A", "analysis": "El sujeto de la oración, y por consiguiente del verbo 'ofrece', es 'el tiempo', mencionado al inicio de la misma oración ('el tiempo suspende su carrera...')." },
+      { "number": "39", "options": { "A": "pasado y futuro", "B": "las fiestas", "C": "la Iglesia y la República", "D": "uso impersonal" }, "answer": "B", "analysis": "En esta estructura, el verbo intransitivo 'bastan' concuerda en plural con su sujeto real pospuesto: 'las fiestas'." },
+      { "number": "40", "options": { "A": "chico", "B": "señor", "C": "el pueblo", "D": "el pueblo tiene dos santos patronos" }, "answer": "C", "analysis": "El pronombre átono 'lo' sustituye al sustantivo 'el pueblo', haciendo referencia a que el pueblo, a pesar de ser chico, tiene dos santos." },
+      { "number": "41", "options": { "A": "pocas", "B": "las gentes", "C": "las fiestas populares", "D": "otras cosas" }, "answer": "C", "analysis": "En la frase 'Y no son necesarias', el sujeto omitido (elíptico) se refiere a 'las fiestas populares', mencionadas justo en la oración anterior." },
+      { "number": "42", "options": { "A": "Todas las personas quieren acompañar al mexicano solitario.", "B": "Cualquier cosa puede ser pretexto para una fiesta o una reunión.", "C": "Las fiestas son momentos propicios para reunirse.", "D": "En cualquier momento los mexicanos están juntos." }, "answer": "B", "analysis": "La oración se explica inmediatamente después en el texto: 'Cualquier pretexto es bueno para interrumpir la marcha del tiempo y celebrar...'." },
+      { "number": "43", "options": { "A": "El calendario mexicano está lleno de fiestas.", "B": "Cada población tiene sus propias festividades.", "C": "Los mexicanos celebran las fiestas según el calendario.", "D": "En el calendario mexicano solo constan las fiestas." }, "answer": "A", "analysis": "La expresión 'está poblado de' se usa metafóricamente para indicar abundancia, lo que equivale a decir que el calendario 'está lleno de fiestas'." },
+      { "number": "44", "options": { "A": "El tiempo deja de correr.", "B": "La carrera se suspende debido al mal tiempo.", "C": "El día 12 de septiembre todos salen a correr.", "D": "La gente deja el trabajo para ir a correr." }, "answer": "A", "analysis": "Es una metáfora del autor; 'suspender su carrera' significa que la noción del tiempo se detiene (el tiempo deja de correr) durante los festejos." },
+      { "number": "45", "options": { "A": "Las grandes fiestas religiosas de México son violentas y agrias.", "B": "Los mexicanos gastan una pequeña parte de sus ingresos en las fiestas.", "C": "En México, las grandes ciudades tienen menos fiestas que los pueblos apartados.", "D": "En cada ciudad o pueblo de México, al menos hay un santo patrono." }, "answer": "D", "analysis": "El texto confirma esto al decir textualmente: 'La vida de cada ciudad y de cada pueblo está regida por un santo', asegurando la existencia de al menos un patrono." },
+      { "number": "46", "options": { "A": "no se autoriza a los ciudadanos a celebrar fiestas", "B": "las personas están muy ocupadas como para celebrar tantas fiestas", "C": "las gentes no ven con buenos ojos la suntuosidad de las fiestas populares", "D": "nadie se interesa por las fiestas populares" }, "answer": "B", "analysis": "En los países ricos 'no hay tiempo, ni humor', lo que implica que el ritmo de vida moderno mantiene a las personas demasiado ocupadas para ese tipo de celebraciones." },
+      { "number": "47", "options": { "A": "La gente pobre de México celebra varias fiestas para experimentar la vida de la gente rica.", "B": "La gente pobre de México gasta tanto dinero en las fiestas que vive mal en otros momentos.", "C": "Por la pobreza la gente solo puede tomar la forma de vida de los de París o de Nueva York durante las festividades.", "D": "Gracias a las celebraciones festivas los mexicanos dejan aparte su pobreza para disfrutar la felicidad de la vida." }, "answer": "D", "analysis": "El texto señala que las fiestas 'compensan de su estrechez y de su miseria', sirviendo como el único lujo donde olvidan sus carencias y disfrutan." }
+    ]
+  },
+  {
+    "id": "reading_2024_02",
+    "type": "reading",
+    "category": "EEE-4",
+    "year": "2024",
+    "title": "PRUEBA 2. COMPRENSIÓN DE LECTURA. TEXTO II. Lea el texto y responda a las preguntas 48-58. Seleccione las opciones directamente en el menú desplegable al final de cada enunciado:",
+    "article": "La biodiversidad, o diversidad biológica, alberga (容纳) la amplia variedad de seres vivos que habitan (48) el planeta Tierra y sus patrones naturales tras miles de millones de años de evolución. La biodiversidad es por tanto el término que incluye las especies vivas que suministran el sistema de soporte vital de la Tierra; una agrupación de plantas, animales, insectos y peces componen los ecosistemas que nos proporcionan (49) comida, agua limpia, aire y energía.<br><br>Sin embargo, sus patrones son ahora también resultado de la influencia creciente de la actividad del ser humano, según el Convenio Internacional sobre la Diversidad Biológica. Nuestro aumento de población, nuestro modelo de consumo y la transformación de los hábitats naturales están desembocando (53) en una crisis de extinción a la que los científicos llaman la sexta gran extinción.<br><br>El 19 de diciembre de 2022, en una reunión de la Conferencia de las Naciones Unidas sobre Biodiversidad de Montreal (Canadá), bajo el nombre COP15, 196 países (entre los que no estaba Estados Unidos) firmaron un acuerdo internacional para proteger la biodiversidad del planeta. Los países firmantes se comprometieron a conservar el 30% de su (50) territorio terrestre y el 30% de sus mares.<br><br>Según las Naciones Unidas, en el último siglo han desaparecido tantas especies como las que se habrían extinguido en 10.000 años si se asume un escenario normal. Además, el 25% de las especies evaluadas por la Unión Internacional para la Conservación de la Naturaleza se encuentran en peligro de extinción.<br><br>Según un estudio del Consejo Superior de Investigaciones Científicas (CSIC), el registro fósil muestra que la vida en nuestro planeta ha sido golpeada por al menos cinco grandes extinciones masivas durante los últimos 500 millones de años. La extinción masiva que ocurrió a finales del periodo Pérmico (二叠纪的), la mayor de todos los tiempos, acabó con más del 90% de las especies marinas dejando (51) los ecosistemas al borde del colapso (崩溃).<br><br>“Este estudio pone de manifiesto que, si las tendencias actuales continúan, la pérdida de biodiversidad prevista para finales de este siglo podría tardar millones de años en recuperarse, posiblemente más allá de nuestra propia existencia como especie”, afirma Michael Benton, profesor de la Universidad de Bristol (Reino Unido).<br><br>En 2010, mucho antes de que el mundo moderno viviera una pandemia mundial y numerosos desastres naturales cada vez más virulentos (激烈的) y comunes debido a los cambios del clima y el calentamiento global, los miembros de las Naciones Unidas ya elaboraron un primer acuerdo para frenar la pérdida de biodiversidad. Aunque la humanidad ha fracasado, no todo está perdido.<br><br>El Convenio sobre la Diversidad Biológica de las Naciones Unidas fijó 20 objetivos para detener la ola de la pérdida de biodiversidad. En 2020, la publicación de un importante informe, alertó de que ningún Gobierno del mundo había estado a la altura de la situación (54). Ninguna de las 20 metas se ha cumplido por completo y solo seis se han cumplido parcialmente.<br><br>Otro informe histórico de la Plataforma Intergubernamental Científica sobre Diversidad Biológica y Servicios de los Ecosistemas del año pasado advirtió que un millón de los casi nueve millones de plantas y animales estimados corren el riesgo de extinguirse en los próximos años debido a la destrucción de hábitat, la contaminación, la sobreexplotación, la propagación de especies invasoras en todo el mundo y, cada vez más, el cambio climático.<br><br>Poner fin a la caída en picado de la biodiversidad pasa por soluciones grandes y pequeñas (55), pero todas ellas urgentes. Con este objetivo (52) arrancó el programa Pristine Seas, del Explorador Residente de National Geographic, Enric Sala. “La vida en los océanos ha ido disminuyendo en todo el mundo debido a la sobrepesca, la destrucción del hábitat y el cambio climático. Sin embargo, solo el 7% del océano está actualmente bajo algún tipo de protección”, afirma.<br><br><div class='reading-select-item'><strong>48. La biodiversidad, o diversidad biológica, alberga la amplia variedad de seres vivos que habitan el planeta Tierra y sus patrones naturales […]</strong><br>__48__</div><div class='reading-select-item'><strong>49. […] una agrupación de plantas, animales, insectos y peces componen los ecosistemas que nos proporcionan comida, agua limpia, aire y energía.</strong><br>__49__</div><div class='reading-select-item'><strong>50. Los países firmantes se comprometieron a conservar el 30% de su territorio terrestre […]</strong><br>__50__</div><div class='reading-select-item'><strong>51. […] acabó con más del 90% de las especies marinas dejando los ecosistemas al borde del colapso.</strong><br>__51__</div><div class='reading-select-item'><strong>52. Con este objetivo arrancó el programa Pristine Seas, del Explorador Residente de National Geographic, Enric Sala.</strong><br>__52__</div><div class='reading-select-item'><strong>53. ¿Cuál de las siguientes explicaciones corresponde al verbo “desembocar” utilizado en el texto?</strong><br>__53__</div><div class='reading-select-item'><strong>54. ¿Cómo se interpreta “ningún Gobierno del mundo había estado a la altura de la situación”?</strong><br>__54__</div><div class='reading-select-item'><strong>55. ¿Qué significa la frase “Poner fin a la caída en picado de la biodiversidad pasa por soluciones grandes y pequeñas”?</strong><br>__55__</div><div class='reading-select-item'><strong>56. Según el texto, ¿cuál de las siguientes afirmaciones es verdadera?</strong><br>__56__</div><div class='reading-select-item'><strong>57. Según el texto, ¿cuál de las siguientes afirmaciones es verdadera?</strong><br>__57__</div><div class='reading-select-item'><strong>58. ¿Cuál podrá ser el título más adecuado para el texto?</strong><br>__58__</div>",
+    "blanks": [
+      { "number": "48", "options": { "A": "la amplia variedad", "B": "seres vivos", "C": "el planeta Tierra y sus patrones naturales", "D": "la biodiversidad, o diversidad biológica" }, "answer": "B", "analysis": "El pronombre relativo 'que' sustituye a su antecedente inmediato y plural 'seres vivos', el cual funciona como sujeto del verbo plural 'habitan'." },
+      { "number": "49", "options": { "A": "una agrupación de plantas, animales, insectos y peces", "B": "plantas, animales, insectos y peces", "C": "los ecosistemas", "D": "comida, agua limpia, aire y energía" }, "answer": "C", "analysis": "El pronombre 'que' actúa como sujeto del verbo 'proporcionan' y su antecedente directo son 'los ecosistemas'." },
+      { "number": "50", "options": { "A": "de la biodiversidad", "B": "del planeta", "C": "de los países firmantes", "D": "de las Naciones Unidas" }, "answer": "C", "analysis": "El posesivo 'su' remite al sujeto de la oración principal, es decir, indica que el territorio pertenece a 'los países firmantes'." },
+      { "number": "51", "options": { "A": "la extinción masiva", "B": "las especies marinas", "C": "más del 90% de las especies marinas", "D": "los ecosistemas" }, "answer": "A", "analysis": "El gerundio 'dejando' introduce una consecuencia de la acción principal; su sujeto lógico es el mismo que el verbo principal 'acabó', que es 'la extinción masiva'." },
+      { "number": "52", "options": { "A": "el programa Pristine Seas", "B": "encontrar soluciones grandes y pequeñas", "C": "poner fin a la caída en picado de la biodiversidad", "D": "detener la sobrepesca, la destrucción del hábitat y el cambio climático" }, "answer": "C", "analysis": "La expresión 'Con este objetivo' remite directamente al propósito central de la oración anterior: 'Poner fin a la caída en picado de la biodiversidad'." },
+      { "number": "53", "options": { "A": "Entrar en el mar.", "B": "Desplazarse de un sitio a otro.", "C": "Llegar a un término.", "D": "Tener influencia." }, "answer": "C", "analysis": "En este contexto, el verbo figurado 'desembocar en' significa terminar, derivar o 'llegar a un término' negativo (una crisis de extinción)." },
+      { "number": "54", "options": { "A": "Ningún Gobierno tiene el mismo nivel que las Naciones Unidas.", "B": "Ningún Gobierno descubrió que se había exagerado la crisis biológica.", "C": "La situación es tan complicada que ningún Gobierno la comprende.", "D": "Ningún Gobierno da suficiente importancia a la pérdida de la biodiversidad." }, "answer": "D", "analysis": "La expresión 'no estar a la altura de la situación' significa no haber actuado con la urgencia o responsabilidad requerida, demostrando que no se da suficiente importancia real al problema." },
+      { "number": "55", "options": { "A": "El frenado de la pérdida de la biodiversidad depende de la escala de las medidas.", "B": "Hay que tomar diversas medidas para impedir la pérdida rápida de la biodiversidad.", "C": "Es inevitable la pérdida de la biodiversidad a pesar de las soluciones que se toman.", "D": "Se ha perdido la mejor oportunidad para frenar la pérdida de la biodiversidad." }, "answer": "B", "analysis": "El texto explica que frenar esta crisis requiere 'soluciones grandes y pequeñas', lo que significa que se deben adoptar 'diversas medidas' de todo tipo." },
+      { "number": "56", "options": { "A": "La biodiversidad no guarda relación con las actividades humanas.", "B": "La biodiversidad abarca tanto los seres existentes como los desaparecidos.", "C": "La sexta extinción masiva de especies ocurrió hace 500 millones de años.", "D": "La biodiversidad incluye todos los seres vivientes en nuestro planeta." }, "answer": "D", "analysis": "En el primer párrafo, el texto define la biodiversidad como aquella que alberga 'la amplia variedad de seres vivos que habitan el planeta Tierra', apoyando de manera exacta la opción D." },
+      { "number": "57", "options": { "A": "La pérdida de una especie necesitará millones de años para recuperarse.", "B": "Las especies marinas se reducen por la sobrepesca, la destrucción del hábitat y el cambio climático.", "C": "En el último siglo se han extinguido la misma cantidad de animales que en un periodo de diez mil años.", "D": "Se estima que casi nueve millones de plantas y animales corren el riesgo de extinguirse en los próximos años." }, "answer": "C", "analysis": "El cuarto párrafo afirma textualmente que 'en el último siglo han desaparecido tantas especies como las que se habrían extinguido en 10.000 años', validando la opción C." },
+      { "number": "58", "options": { "A": "Las extinciones de las especies vivas", "B": "¿Cómo proteger la biodiversidad de nuestro planeta?", "C": "La urgencia de frenar la pérdida de la biodiversidad", "D": "La conservación de los ecosistemas del planeta" }, "answer": "C", "analysis": "Dado que el tema central detalla la acelerada crisis biológica y hace hincapié en soluciones 'urgentes' (informes alarmantes), la mejor síntesis global es 'La urgencia de frenar la pérdida de la biodiversidad'." }
     ]
   }
 ]
